@@ -1,0 +1,366 @@
+[
+  {
+    "noise_std": 0.02,
+    "budget": 4,
+    "allocation": "first",
+    "mean_error_reduction_from_free_queries": 0.10810745755831401,
+    "seed_sd_reduction": 0.0071391020041750766,
+    "seed_error_reductions": [
+      0.11419741809368134,
+      0.10987403243780136,
+      0.10025092214345932
+    ],
+    "all_seeds_favor_free_queries": true
+  },
+  {
+    "noise_std": 0.02,
+    "budget": 4,
+    "allocation": "balanced",
+    "mean_error_reduction_from_free_queries": 0.10810745755831401,
+    "seed_sd_reduction": 0.0071391020041750766,
+    "seed_error_reductions": [
+      0.11419741809368134,
+      0.10987403243780136,
+      0.10025092214345932
+    ],
+    "all_seeds_favor_free_queries": true
+  },
+  {
+    "noise_std": 0.02,
+    "budget": 5,
+    "allocation": "first",
+    "mean_error_reduction_from_free_queries": 0.09464551756779353,
+    "seed_sd_reduction": 0.010013571279663538,
+    "seed_error_reductions": [
+      0.10605964064598083,
+      0.08733846992254257,
+      0.09053844213485718
+    ],
+    "all_seeds_favor_free_queries": true
+  },
+  {
+    "noise_std": 0.02,
+    "budget": 5,
+    "allocation": "balanced",
+    "mean_error_reduction_from_free_queries": 0.11869725833336513,
+    "seed_sd_reduction": 0.010085592452577742,
+    "seed_error_reductions": [
+      0.13001544773578644,
+      0.11541368812322617,
+      0.11066263914108276
+    ],
+    "all_seeds_favor_free_queries": true
+  },
+  {
+    "noise_std": 0.02,
+    "budget": 6,
+    "allocation": "first",
+    "mean_error_reduction_from_free_queries": 0.09244786699612935,
+    "seed_sd_reduction": 0.0007540212742498046,
+    "seed_error_reductions": [
+      0.09324058890342712,
+      0.09173966944217682,
+      0.09236334264278412
+    ],
+    "all_seeds_favor_free_queries": true
+  },
+  {
+    "noise_std": 0.02,
+    "budget": 6,
+    "allocation": "balanced",
+    "mean_error_reduction_from_free_queries": 0.13394818206628165,
+    "seed_sd_reduction": 0.002105888798920161,
+    "seed_error_reductions": [
+      0.13162530958652496,
+      0.13448674976825714,
+      0.1357324868440628
+    ],
+    "all_seeds_favor_free_queries": true
+  },
+  {
+    "noise_std": 0.02,
+    "budget": 8,
+    "allocation": "first",
+    "mean_error_reduction_from_free_queries": 0.0765068456530571,
+    "seed_sd_reduction": 0.005565036232340572,
+    "seed_error_reductions": [
+      0.08008038252592087,
+      0.0793452262878418,
+      0.07009492814540863
+    ],
+    "all_seeds_favor_free_queries": true
+  },
+  {
+    "noise_std": 0.02,
+    "budget": 8,
+    "allocation": "balanced",
+    "mean_error_reduction_from_free_queries": 0.11422712355852127,
+    "seed_sd_reduction": 0.006305447412886141,
+    "seed_error_reductions": [
+      0.12150321155786514,
+      0.110359787940979,
+      0.11081837117671967
+    ],
+    "all_seeds_favor_free_queries": true
+  },
+  {
+    "noise_std": 0.02,
+    "budget": 10,
+    "allocation": "first",
+    "mean_error_reduction_from_free_queries": 0.061555273830890656,
+    "seed_sd_reduction": 0.007086964635860097,
+    "seed_error_reductions": [
+      0.05459681153297424,
+      0.0687641054391861,
+      0.06130490452051163
+    ],
+    "all_seeds_favor_free_queries": true
+  },
+  {
+    "noise_std": 0.02,
+    "budget": 10,
+    "allocation": "balanced",
+    "mean_error_reduction_from_free_queries": 0.09548315654198329,
+    "seed_sd_reduction": 0.002729463218559058,
+    "seed_error_reductions": [
+      0.09235569834709167,
+      0.09738485515117645,
+      0.09670891612768173
+    ],
+    "all_seeds_favor_free_queries": true
+  },
+  {
+    "noise_std": 0.02,
+    "budget": 12,
+    "allocation": "first",
+    "mean_error_reduction_from_free_queries": -0.02404556671778361,
+    "seed_sd_reduction": 0.12153728871675482,
+    "seed_error_reductions": [
+      -0.16421443223953247,
+      0.052024632692337036,
+      0.040053099393844604
+    ],
+    "all_seeds_favor_free_queries": false
+  },
+  {
+    "noise_std": 0.02,
+    "budget": 12,
+    "allocation": "balanced",
+    "mean_error_reduction_from_free_queries": 0.01848634084065755,
+    "seed_sd_reduction": 0.12363348967666307,
+    "seed_error_reductions": [
+      -0.12420554459095001,
+      0.09364137053489685,
+      0.08602319657802582
+    ],
+    "all_seeds_favor_free_queries": false
+  },
+  {
+    "noise_std": 0.02,
+    "budget": 14,
+    "allocation": "first",
+    "mean_error_reduction_from_free_queries": 0.03893052041530609,
+    "seed_sd_reduction": 0.005119850879784325,
+    "seed_error_reductions": [
+      0.044522546231746674,
+      0.0377957746386528,
+      0.0344732403755188
+    ],
+    "all_seeds_favor_free_queries": true
+  },
+  {
+    "noise_std": 0.02,
+    "budget": 14,
+    "allocation": "balanced",
+    "mean_error_reduction_from_free_queries": 0.0762583538889885,
+    "seed_sd_reduction": 0.007826971947255795,
+    "seed_error_reductions": [
+      0.08398039638996124,
+      0.07646415382623672,
+      0.06833051145076752
+    ],
+    "all_seeds_favor_free_queries": true
+  },
+  {
+    "noise_std": 0.08,
+    "budget": 4,
+    "allocation": "first",
+    "mean_error_reduction_from_free_queries": 0.04070466756820679,
+    "seed_sd_reduction": 0.021956158389088005,
+    "seed_error_reductions": [
+      0.05091363191604614,
+      0.015502780675888062,
+      0.05569759011268616
+    ],
+    "all_seeds_favor_free_queries": true
+  },
+  {
+    "noise_std": 0.08,
+    "budget": 4,
+    "allocation": "balanced",
+    "mean_error_reduction_from_free_queries": 0.04070466756820679,
+    "seed_sd_reduction": 0.021956158389088005,
+    "seed_error_reductions": [
+      0.05091363191604614,
+      0.015502780675888062,
+      0.05569759011268616
+    ],
+    "all_seeds_favor_free_queries": true
+  },
+  {
+    "noise_std": 0.08,
+    "budget": 5,
+    "allocation": "first",
+    "mean_error_reduction_from_free_queries": 0.09655157725016277,
+    "seed_sd_reduction": 0.012910972282116987,
+    "seed_error_reductions": [
+      0.10771480202674866,
+      0.09952741861343384,
+      0.08241251111030579
+    ],
+    "all_seeds_favor_free_queries": true
+  },
+  {
+    "noise_std": 0.08,
+    "budget": 5,
+    "allocation": "balanced",
+    "mean_error_reduction_from_free_queries": 0.10641398032506307,
+    "seed_sd_reduction": 0.007494015621070857,
+    "seed_error_reductions": [
+      0.11461606621742249,
+      0.10470137000083923,
+      0.09992450475692749
+    ],
+    "all_seeds_favor_free_queries": true
+  },
+  {
+    "noise_std": 0.08,
+    "budget": 6,
+    "allocation": "first",
+    "mean_error_reduction_from_free_queries": 0.12359367311000824,
+    "seed_sd_reduction": 0.010103342889525297,
+    "seed_error_reductions": [
+      0.1341659426689148,
+      0.12257929146289825,
+      0.11403578519821167
+    ],
+    "all_seeds_favor_free_queries": true
+  },
+  {
+    "noise_std": 0.08,
+    "budget": 6,
+    "allocation": "balanced",
+    "mean_error_reduction_from_free_queries": 0.1355272183815638,
+    "seed_sd_reduction": 0.008188891454869642,
+    "seed_error_reductions": [
+      0.14464408159255981,
+      0.13314135372638702,
+      0.12879621982574463
+    ],
+    "all_seeds_favor_free_queries": true
+  },
+  {
+    "noise_std": 0.08,
+    "budget": 8,
+    "allocation": "first",
+    "mean_error_reduction_from_free_queries": 0.1603963573773702,
+    "seed_sd_reduction": 0.005097151598963688,
+    "seed_error_reductions": [
+      0.16458579897880554,
+      0.16188177466392517,
+      0.15472149848937988
+    ],
+    "all_seeds_favor_free_queries": true
+  },
+  {
+    "noise_std": 0.08,
+    "budget": 8,
+    "allocation": "balanced",
+    "mean_error_reduction_from_free_queries": 0.17495501041412354,
+    "seed_sd_reduction": 0.004043066242413307,
+    "seed_error_reductions": [
+      0.17641711235046387,
+      0.17806363105773926,
+      0.17038428783416748
+    ],
+    "all_seeds_favor_free_queries": true
+  },
+  {
+    "noise_std": 0.08,
+    "budget": 10,
+    "allocation": "first",
+    "mean_error_reduction_from_free_queries": 0.16833755870660147,
+    "seed_sd_reduction": 0.001275382186157686,
+    "seed_error_reductions": [
+      0.16806547343730927,
+      0.16722017526626587,
+      0.16972702741622925
+    ],
+    "all_seeds_favor_free_queries": true
+  },
+  {
+    "noise_std": 0.08,
+    "budget": 10,
+    "allocation": "balanced",
+    "mean_error_reduction_from_free_queries": 0.18553525706132254,
+    "seed_sd_reduction": 0.01378141158117814,
+    "seed_error_reductions": [
+      0.2012261003255844,
+      0.1753930151462555,
+      0.17998665571212769
+    ],
+    "all_seeds_favor_free_queries": true
+  },
+  {
+    "noise_std": 0.08,
+    "budget": 12,
+    "allocation": "first",
+    "mean_error_reduction_from_free_queries": 0.16311554114023843,
+    "seed_sd_reduction": 0.005528606052731438,
+    "seed_error_reductions": [
+      0.1685790866613388,
+      0.15752409398555756,
+      0.16324344277381897
+    ],
+    "all_seeds_favor_free_queries": true
+  },
+  {
+    "noise_std": 0.08,
+    "budget": 12,
+    "allocation": "balanced",
+    "mean_error_reduction_from_free_queries": 0.19270398219426474,
+    "seed_sd_reduction": 0.006445981116842899,
+    "seed_error_reductions": [
+      0.2001228779554367,
+      0.18847428262233734,
+      0.18951478600502014
+    ],
+    "all_seeds_favor_free_queries": true
+  },
+  {
+    "noise_std": 0.08,
+    "budget": 14,
+    "allocation": "first",
+    "mean_error_reduction_from_free_queries": 0.16238870223363241,
+    "seed_sd_reduction": 0.00894725516501664,
+    "seed_error_reductions": [
+      0.16953742504119873,
+      0.16527384519577026,
+      0.15235483646392822
+    ],
+    "all_seeds_favor_free_queries": true
+  },
+  {
+    "noise_std": 0.08,
+    "budget": 14,
+    "allocation": "balanced",
+    "mean_error_reduction_from_free_queries": 0.1945589284102122,
+    "seed_sd_reduction": 0.001822154805551099,
+    "seed_error_reductions": [
+      0.19647365808486938,
+      0.19435694813728333,
+      0.1928461790084839
+    ],
+    "all_seeds_favor_free_queries": true
+  }
+]

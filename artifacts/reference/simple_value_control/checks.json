@@ -1,0 +1,107 @@
+{
+  "value": {
+    "oracle_context_verified": true,
+    "query_calls": 3,
+    "q2_gradient_L1": 0.05180933699011803,
+    "q3_gradient_L1": 0.169283639639616
+  },
+  "address": {
+    "oracle_context_verified": true,
+    "query_calls": 3,
+    "q2_gradient_L1": 0.0009305406420025975,
+    "q3_gradient_L1": 0.02659442648291588
+  },
+  "hidden_bit_nonleakage": true,
+  "parameter_counts": {
+    "adaptive": 11331,
+    "fixed": 11464
+  },
+  "linear_observation_identities": true,
+  "linear_hidden_bit_nonleakage": true,
+  "linear_address_bin_counts": [
+    512.0,
+    512.0,
+    512.0,
+    512.0,
+    512.0,
+    512.0,
+    512.0,
+    512.0,
+    512.0,
+    512.0,
+    512.0,
+    512.0,
+    512.0,
+    512.0,
+    512.0,
+    512.0
+  ],
+  "oscillatory_address_bin_counts": [
+    512.0,
+    512.0,
+    512.0,
+    512.0,
+    512.0,
+    512.0,
+    512.0,
+    512.0,
+    512.0,
+    512.0,
+    512.0,
+    512.0,
+    512.0,
+    512.0,
+    512.0,
+    512.0
+  ],
+  "original_checkpoint_regression": {
+    "value_guided_seed0": "all per-task metrics bitwise identical",
+    "address_guided_seed0": "all per-task metrics bitwise identical",
+    "address_oracle_seed0": "all per-task metrics bitwise identical"
+  },
+  "simple_value_observation_identities": true,
+  "address_and_static_coefficients_unchanged": true,
+  "linear_amplitude_bin_counts": [
+    512.0,
+    512.0,
+    512.0,
+    512.0,
+    512.0,
+    512.0,
+    512.0,
+    512.0,
+    512.0,
+    512.0,
+    512.0,
+    512.0,
+    512.0,
+    512.0,
+    512.0,
+    512.0
+  ],
+  "oscillatory_amplitude_bin_counts": [
+    512.0,
+    512.0,
+    512.0,
+    512.0,
+    512.0,
+    512.0,
+    512.0,
+    512.0,
+    512.0,
+    512.0,
+    512.0,
+    512.0,
+    512.0,
+    512.0,
+    512.0,
+    512.0
+  ],
+  "simple_value_identified_by_first_two_fixed_observations": true,
+  "address_control_checkpoint_regression": {
+    "address_linear_fixed_seed0": "all per-task metrics bitwise identical",
+    "address_linear_adaptive_seed0": "all per-task metrics bitwise identical",
+    "address_linear_guided_seed0": "all per-task metrics bitwise identical",
+    "address_linear_oracle_seed0": "all per-task metrics bitwise identical"
+  }
+}

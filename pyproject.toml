@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "adaptivity-realizability"
+version = "0.1.0"
+description = "Reproducibility tools for Adaptivity Under Realizability Constraints"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["numpy==2.5.3", "matplotlib==3.11.2", "torch==2.14.1"]
+authors = [
+  {name = "Anastasis Kratsios"},
+  {name = "A. Martina Neuman"},
+  {name = "Philipp Petersen"},
+]
+
+[project.optional-dependencies]
+dev = ["pytest==9.2.0", "ruff==0.17.6"]
+
+[project.urls]
+Paper = "https://arxiv.org/abs/2605.04995"
+
+[project.scripts]
+adaptivity = "adaptivity.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-ra"
+
+[tool.ruff]
+target-version = "py311"
+line-length = 110
+extend-exclude = ["experiments", "artifacts", "provenance", "outputs"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]
+
+[tool.ruff.lint.per-file-ignores]
+"reproduce.py" = ["E402"]
+"src/adaptivity/figures.py" = ["E402"]

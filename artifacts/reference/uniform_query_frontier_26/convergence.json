@@ -1,0 +1,332 @@
+[
+  {
+    "stage": "primary",
+    "budget": 3,
+    "seed": 0,
+    "best_step": 10000,
+    "best_validation_error": 0.3442479372024536,
+    "last_step": 10000,
+    "final_validation_error": 0.3442479372024536,
+    "last_interval_improvement": 0.0005421042442321777
+  },
+  {
+    "stage": "primary",
+    "budget": 3,
+    "seed": 1,
+    "best_step": 8000,
+    "best_validation_error": 0.3431167006492615,
+    "last_step": 10000,
+    "final_validation_error": 0.3441152572631836,
+    "last_interval_improvement": 0.00014215707778930664
+  },
+  {
+    "stage": "primary",
+    "budget": 3,
+    "seed": 2,
+    "best_step": 9000,
+    "best_validation_error": 0.3463780879974365,
+    "last_step": 10000,
+    "final_validation_error": 0.347818523645401,
+    "last_interval_improvement": -0.0014404356479644775
+  },
+  {
+    "stage": "primary",
+    "budget": 4,
+    "seed": 0,
+    "best_step": 9000,
+    "best_validation_error": 0.2816515564918518,
+    "last_step": 10000,
+    "final_validation_error": 0.2821310758590698,
+    "last_interval_improvement": -0.0004795193672180176
+  },
+  {
+    "stage": "primary",
+    "budget": 4,
+    "seed": 1,
+    "best_step": 9000,
+    "best_validation_error": 0.28040140867233276,
+    "last_step": 10000,
+    "final_validation_error": 0.2825617790222168,
+    "last_interval_improvement": -0.002160370349884033
+  },
+  {
+    "stage": "primary",
+    "budget": 4,
+    "seed": 2,
+    "best_step": 10000,
+    "best_validation_error": 0.2845629155635834,
+    "last_step": 10000,
+    "final_validation_error": 0.2845629155635834,
+    "last_interval_improvement": 0.0004819929599761963
+  },
+  {
+    "stage": "primary",
+    "budget": 5,
+    "seed": 0,
+    "best_step": 10000,
+    "best_validation_error": 0.23582693934440613,
+    "last_step": 10000,
+    "final_validation_error": 0.23582693934440613,
+    "last_interval_improvement": 0.0028843581676483154
+  },
+  {
+    "stage": "primary",
+    "budget": 5,
+    "seed": 1,
+    "best_step": 9000,
+    "best_validation_error": 0.23484233021736145,
+    "last_step": 10000,
+    "final_validation_error": 0.23623019456863403,
+    "last_interval_improvement": -0.001387864351272583
+  },
+  {
+    "stage": "primary",
+    "budget": 5,
+    "seed": 2,
+    "best_step": 8000,
+    "best_validation_error": 0.23944613337516785,
+    "last_step": 10000,
+    "final_validation_error": 0.239906445145607,
+    "last_interval_improvement": 0.001673772931098938
+  },
+  {
+    "stage": "primary",
+    "budget": 6,
+    "seed": 0,
+    "best_step": 7000,
+    "best_validation_error": 0.19581061601638794,
+    "last_step": 10000,
+    "final_validation_error": 0.1970718801021576,
+    "last_interval_improvement": -0.0008520931005477905
+  },
+  {
+    "stage": "primary",
+    "budget": 6,
+    "seed": 1,
+    "best_step": 8000,
+    "best_validation_error": 0.19386552274227142,
+    "last_step": 10000,
+    "final_validation_error": 0.19721080362796783,
+    "last_interval_improvement": 0.005517527461051941
+  },
+  {
+    "stage": "primary",
+    "budget": 6,
+    "seed": 2,
+    "best_step": 8000,
+    "best_validation_error": 0.19169501960277557,
+    "last_step": 10000,
+    "final_validation_error": 0.194863423705101,
+    "last_interval_improvement": -0.0007399171590805054
+  },
+  {
+    "stage": "primary",
+    "budget": 8,
+    "seed": 0,
+    "best_step": 9000,
+    "best_validation_error": 0.15756919980049133,
+    "last_step": 10000,
+    "final_validation_error": 0.15823936462402344,
+    "last_interval_improvement": -0.0006701648235321045
+  },
+  {
+    "stage": "primary",
+    "budget": 8,
+    "seed": 1,
+    "best_step": 8000,
+    "best_validation_error": 0.15451255440711975,
+    "last_step": 10000,
+    "final_validation_error": 0.1548805981874466,
+    "last_interval_improvement": 0.00022777915000915527
+  },
+  {
+    "stage": "primary",
+    "budget": 8,
+    "seed": 2,
+    "best_step": 10000,
+    "best_validation_error": 0.15383565425872803,
+    "last_step": 10000,
+    "final_validation_error": 0.15383565425872803,
+    "last_interval_improvement": 0.0016853660345077515
+  },
+  {
+    "stage": "primary",
+    "budget": 10,
+    "seed": 0,
+    "best_step": 10000,
+    "best_validation_error": 0.12580087780952454,
+    "last_step": 10000,
+    "final_validation_error": 0.12580087780952454,
+    "last_interval_improvement": 0.0007554292678833008
+  },
+  {
+    "stage": "primary",
+    "budget": 10,
+    "seed": 1,
+    "best_step": 8000,
+    "best_validation_error": 0.13478699326515198,
+    "last_step": 10000,
+    "final_validation_error": 0.13912609219551086,
+    "last_interval_improvement": -0.002478167414665222
+  },
+  {
+    "stage": "primary",
+    "budget": 10,
+    "seed": 2,
+    "best_step": 10000,
+    "best_validation_error": 0.13476160168647766,
+    "last_step": 10000,
+    "final_validation_error": 0.13476160168647766,
+    "last_interval_improvement": 0.004598245024681091
+  },
+  {
+    "stage": "primary",
+    "budget": 12,
+    "seed": 0,
+    "best_step": 9000,
+    "best_validation_error": 0.11974351108074188,
+    "last_step": 10000,
+    "final_validation_error": 0.12091341614723206,
+    "last_interval_improvement": -0.0011699050664901733
+  },
+  {
+    "stage": "primary",
+    "budget": 12,
+    "seed": 1,
+    "best_step": 8000,
+    "best_validation_error": 0.11866967380046844,
+    "last_step": 10000,
+    "final_validation_error": 0.11950874328613281,
+    "last_interval_improvement": -0.0001748800277709961
+  },
+  {
+    "stage": "primary",
+    "budget": 12,
+    "seed": 2,
+    "best_step": 10000,
+    "best_validation_error": 0.12410496175289154,
+    "last_step": 10000,
+    "final_validation_error": 0.12410496175289154,
+    "last_interval_improvement": 0.0012692660093307495
+  },
+  {
+    "stage": "primary",
+    "budget": 14,
+    "seed": 0,
+    "best_step": 9000,
+    "best_validation_error": 0.11459536850452423,
+    "last_step": 10000,
+    "final_validation_error": 0.11545628309249878,
+    "last_interval_improvement": -0.0008609145879745483
+  },
+  {
+    "stage": "primary",
+    "budget": 14,
+    "seed": 1,
+    "best_step": 9000,
+    "best_validation_error": 0.11631672084331512,
+    "last_step": 10000,
+    "final_validation_error": 0.11713857203722,
+    "last_interval_improvement": -0.0008218511939048767
+  },
+  {
+    "stage": "primary",
+    "budget": 14,
+    "seed": 2,
+    "best_step": 10000,
+    "best_validation_error": 0.11390800774097443,
+    "last_step": 10000,
+    "final_validation_error": 0.11390800774097443,
+    "last_interval_improvement": 9.639561176300049e-05
+  },
+  {
+    "stage": "primary",
+    "budget": 16,
+    "seed": 0,
+    "best_step": 9000,
+    "best_validation_error": 0.10201434791088104,
+    "last_step": 10000,
+    "final_validation_error": 0.10270979255437851,
+    "last_interval_improvement": -0.000695444643497467
+  },
+  {
+    "stage": "primary",
+    "budget": 16,
+    "seed": 1,
+    "best_step": 9000,
+    "best_validation_error": 0.10874740034341812,
+    "last_step": 10000,
+    "final_validation_error": 0.11034534871578217,
+    "last_interval_improvement": -0.0015979483723640442
+  },
+  {
+    "stage": "primary",
+    "budget": 16,
+    "seed": 2,
+    "best_step": 10000,
+    "best_validation_error": 0.11026637256145477,
+    "last_step": 10000,
+    "final_validation_error": 0.11026637256145477,
+    "last_interval_improvement": 0.0017680078744888306
+  },
+  {
+    "stage": "primary",
+    "budget": 20,
+    "seed": 0,
+    "best_step": 10000,
+    "best_validation_error": 0.11832617223262787,
+    "last_step": 10000,
+    "final_validation_error": 0.11832617223262787,
+    "last_interval_improvement": 0.0010368824005126953
+  },
+  {
+    "stage": "primary",
+    "budget": 20,
+    "seed": 1,
+    "best_step": 10000,
+    "best_validation_error": 0.10330895334482193,
+    "last_step": 10000,
+    "final_validation_error": 0.10330895334482193,
+    "last_interval_improvement": 0.0007592514157295227
+  },
+  {
+    "stage": "primary",
+    "budget": 20,
+    "seed": 2,
+    "best_step": 10000,
+    "best_validation_error": 0.10375971347093582,
+    "last_step": 10000,
+    "final_validation_error": 0.10375971347093582,
+    "last_interval_improvement": 4.976987838745117e-05
+  },
+  {
+    "stage": "primary",
+    "budget": 26,
+    "seed": 0,
+    "best_step": 9000,
+    "best_validation_error": 0.10631559789180756,
+    "last_step": 10000,
+    "final_validation_error": 0.10885556042194366,
+    "last_interval_improvement": -0.0025399625301361084
+  },
+  {
+    "stage": "primary",
+    "budget": 26,
+    "seed": 1,
+    "best_step": 10000,
+    "best_validation_error": 0.09464722126722336,
+    "last_step": 10000,
+    "final_validation_error": 0.09464722126722336,
+    "last_interval_improvement": 0.00284392386674881
+  },
+  {
+    "stage": "primary",
+    "budget": 26,
+    "seed": 2,
+    "best_step": 10000,
+    "best_validation_error": 0.1011631041765213,
+    "last_step": 10000,
+    "final_validation_error": 0.1011631041765213,
+    "last_interval_improvement": 0.0005218386650085449
+  }
+]

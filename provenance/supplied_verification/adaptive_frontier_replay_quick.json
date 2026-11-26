@@ -1,0 +1,24 @@
+{
+  "models": 4,
+  "evaluations": 4,
+  "validation_replays_exact": true,
+  "grid_maximum_arrays_bitwise_equal": true,
+  "records": [
+    {
+      "key": "simple_value_n26_seed0",
+      "noise": 0.08
+    },
+    {
+      "key": "hard_value_n26_seed0",
+      "noise": 0.08
+    },
+    {
+      "key": "simple_address_n26_seed0",
+      "noise": 0.08
+    },
+    {
+      "key": "hard_address_n26_seed0",
+      "noise": 0.08
+    }
+  ]
+}

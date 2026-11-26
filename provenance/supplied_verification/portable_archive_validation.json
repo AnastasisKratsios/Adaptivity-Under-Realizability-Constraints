@@ -1,0 +1,32 @@
+{
+  "extracted_archives": [
+    "reproducibility.zip",
+    "reproducibility_frontiers_value.zip",
+    "reproducibility_frontiers_address.zip"
+  ],
+  "all_extract_into_common_directory": true,
+  "source_audit_passed": true,
+  "array_audit_passed": true,
+  "portable_figure_generation_passed": true,
+  "generated_files_byte_identical": {
+    "address_queries.png": "060c85dfb3c97f777fd1b4bbe2b9cf753483a9761d9d33dd87c9d696cf589938",
+    "noise_and_budget.png": "3f2b891ea2c8e5747cda8e03faee28ba1c51342b515fe84315a2b9ce4976d0c4",
+    "query_recovery.png": "fe0f740c1fd38d70cd0da1c5c95105294e5a638195afcab22b622cd9e9bebcd2",
+    "adaptive_frontiers_by_family.png": "4ab18090c669e71b31cb7aa17c64b006fd95c18491b9c21e30939407869d6683",
+    "result_tables.tex": "282b6d025c345e8827ebdc0e0d8e22f428b473fa8fdbe13b10b230e6764e8106"
+  },
+  "source_external_data_dependencies": false,
+  "note": "Only installed library dependencies supplied through PYTHONPATH; all scientific code, checkpoints and data loaded from extracted package.",
+  "adaptive_audit": {
+    "models": 132,
+    "new_checkpoint_files": 99,
+    "reused_checkpoint_files": 33,
+    "histories_verified": 132,
+    "model_noise_evaluations": 8316,
+    "grid_maximum_arrays_verified": 8316,
+    "summary_rows": 2772,
+    "frontier_rows": 704,
+    "source_hashes_verified": true,
+    "summary_and_frontiers_exact": true
+  }
+}

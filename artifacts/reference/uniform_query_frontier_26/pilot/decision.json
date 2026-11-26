@@ -1,0 +1,58 @@
+{
+  "rule": "All four first-crossing noise tolerances of the mean error increase from 20 to 26 queries, and at least two of the three individual seeds improve at each threshold. All crossings must be bracketed. No seed is dropped or retried.",
+  "passed": true,
+  "thresholds": [
+    {
+      "error_threshold": 0.1,
+      "tolerance_20": 0.07164188495461647,
+      "tolerance_26": 0.0764470500554517,
+      "mean_gain": 0.004805165100835229,
+      "seed_gains": [
+        0.006237249337221397,
+        0.005803300645532236,
+        -0.00011166251741023814
+      ],
+      "all_bracketed": true,
+      "pass_threshold": true
+    },
+    {
+      "error_threshold": 0.15,
+      "tolerance_20": 0.1159234371236059,
+      "tolerance_26": 0.127526726217695,
+      "mean_gain": 0.011603289094089114,
+      "seed_gains": [
+        0.019674529079812098,
+        0.00703658722290236,
+        0.006751275831529471
+      ],
+      "all_bracketed": true,
+      "pass_threshold": true
+    },
+    {
+      "error_threshold": 0.2,
+      "tolerance_20": 0.1496273069532845,
+      "tolerance_26": 0.16502729801952506,
+      "mean_gain": 0.01539999106624057,
+      "seed_gains": [
+        0.025872112833038585,
+        0.008239739691420667,
+        0.012291959492389676
+      ],
+      "all_bracketed": true,
+      "pass_threshold": true
+    },
+    {
+      "error_threshold": 0.25,
+      "tolerance_20": 0.1815266650594537,
+      "tolerance_26": 0.19915070074592767,
+      "mean_gain": 0.01762403568647397,
+      "seed_gains": [
+        0.028747939860409272,
+        0.008530953991084833,
+        0.015047740102993923
+      ],
+      "all_bracketed": true,
+      "pass_threshold": true
+    }
+  ]
+}

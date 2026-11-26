@@ -1,0 +1,7 @@
+{
+  "stage": "training_complete",
+  "step": 10000,
+  "best_step": 9000,
+  "best_error": 0.11974351108074188,
+  "seconds": 398.97429700009525
+}

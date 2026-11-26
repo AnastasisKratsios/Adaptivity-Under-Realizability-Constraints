@@ -1,0 +1,12 @@
+{
+  "models": 132,
+  "new_checkpoint_files": 99,
+  "reused_checkpoint_files": 33,
+  "histories_verified": 132,
+  "model_noise_evaluations": 8316,
+  "grid_maximum_arrays_verified": 8316,
+  "summary_rows": 2772,
+  "frontier_rows": 704,
+  "source_hashes_verified": true,
+  "summary_and_frontiers_exact": true
+}

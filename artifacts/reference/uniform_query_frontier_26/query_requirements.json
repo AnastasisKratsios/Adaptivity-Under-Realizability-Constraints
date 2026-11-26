@@ -1,0 +1,1766 @@
+[
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.0,
+    "minimum_tested_budget": 8,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.001,
+    "minimum_tested_budget": 8,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.0025,
+    "minimum_tested_budget": 8,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.005,
+    "minimum_tested_budget": 8,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.01,
+    "minimum_tested_budget": 8,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.015,
+    "minimum_tested_budget": 8,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.02,
+    "minimum_tested_budget": 8,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.025,
+    "minimum_tested_budget": 8,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.03,
+    "minimum_tested_budget": 8,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.035,
+    "minimum_tested_budget": 8,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.04,
+    "minimum_tested_budget": 8,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.045,
+    "minimum_tested_budget": 10,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.05,
+    "minimum_tested_budget": 10,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.055,
+    "minimum_tested_budget": 10,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.06,
+    "minimum_tested_budget": 12,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.065,
+    "minimum_tested_budget": 12,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.07,
+    "minimum_tested_budget": 16,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.075,
+    "minimum_tested_budget": 26,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.08,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.085,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.09,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.095,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.1,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.105,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.11,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.115,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.12,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.125,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.13,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.135,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.14,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.145,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.15,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.155,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.16,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.165,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.17,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.175,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.18,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.185,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.19,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.195,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.2,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.205,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.21,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.215,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.22,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.225,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.23,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.235,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.24,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.245,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.25,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.255,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.26,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.265,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.27,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.275,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.28,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.285,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.29,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.295,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "test_noise": 0.3,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.0,
+    "minimum_tested_budget": 5,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.001,
+    "minimum_tested_budget": 5,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.0025,
+    "minimum_tested_budget": 5,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.005,
+    "minimum_tested_budget": 5,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.01,
+    "minimum_tested_budget": 5,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.015,
+    "minimum_tested_budget": 5,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.02,
+    "minimum_tested_budget": 5,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.025,
+    "minimum_tested_budget": 5,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.03,
+    "minimum_tested_budget": 6,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.035,
+    "minimum_tested_budget": 6,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.04,
+    "minimum_tested_budget": 6,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.045,
+    "minimum_tested_budget": 6,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.05,
+    "minimum_tested_budget": 6,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.055,
+    "minimum_tested_budget": 8,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.06,
+    "minimum_tested_budget": 8,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.065,
+    "minimum_tested_budget": 8,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.07,
+    "minimum_tested_budget": 8,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.075,
+    "minimum_tested_budget": 8,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.08,
+    "minimum_tested_budget": 10,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.085,
+    "minimum_tested_budget": 10,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.09,
+    "minimum_tested_budget": 10,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.095,
+    "minimum_tested_budget": 12,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.1,
+    "minimum_tested_budget": 12,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.105,
+    "minimum_tested_budget": 14,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.11,
+    "minimum_tested_budget": 16,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.115,
+    "minimum_tested_budget": 20,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.12,
+    "minimum_tested_budget": 26,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.125,
+    "minimum_tested_budget": 26,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.13,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.135,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.14,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.145,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.15,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.155,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.16,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.165,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.17,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.175,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.18,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.185,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.19,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.195,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.2,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.205,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.21,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.215,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.22,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.225,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.23,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.235,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.24,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.245,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.25,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.255,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.26,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.265,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.27,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.275,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.28,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.285,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.29,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.295,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "test_noise": 0.3,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.0,
+    "minimum_tested_budget": 4,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.001,
+    "minimum_tested_budget": 4,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.0025,
+    "minimum_tested_budget": 4,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.005,
+    "minimum_tested_budget": 4,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.01,
+    "minimum_tested_budget": 4,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.015,
+    "minimum_tested_budget": 4,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.02,
+    "minimum_tested_budget": 4,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.025,
+    "minimum_tested_budget": 4,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.03,
+    "minimum_tested_budget": 4,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.035,
+    "minimum_tested_budget": 5,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.04,
+    "minimum_tested_budget": 5,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.045,
+    "minimum_tested_budget": 5,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.05,
+    "minimum_tested_budget": 5,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.055,
+    "minimum_tested_budget": 5,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.06,
+    "minimum_tested_budget": 5,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.065,
+    "minimum_tested_budget": 6,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.07,
+    "minimum_tested_budget": 6,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.075,
+    "minimum_tested_budget": 6,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.08,
+    "minimum_tested_budget": 6,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.085,
+    "minimum_tested_budget": 8,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.09,
+    "minimum_tested_budget": 8,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.095,
+    "minimum_tested_budget": 8,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.1,
+    "minimum_tested_budget": 8,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.105,
+    "minimum_tested_budget": 8,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.11,
+    "minimum_tested_budget": 10,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.115,
+    "minimum_tested_budget": 10,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.12,
+    "minimum_tested_budget": 10,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.125,
+    "minimum_tested_budget": 12,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.13,
+    "minimum_tested_budget": 12,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.135,
+    "minimum_tested_budget": 14,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.14,
+    "minimum_tested_budget": 14,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.145,
+    "minimum_tested_budget": 16,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.15,
+    "minimum_tested_budget": 26,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.155,
+    "minimum_tested_budget": 26,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.16,
+    "minimum_tested_budget": 26,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.165,
+    "minimum_tested_budget": 26,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.17,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.175,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.18,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.185,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.19,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.195,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.2,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.205,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.21,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.215,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.22,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.225,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.23,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.235,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.24,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.245,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.25,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.255,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.26,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.265,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.27,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.275,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.28,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.285,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.29,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.295,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "test_noise": 0.3,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.0,
+    "minimum_tested_budget": 4,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.001,
+    "minimum_tested_budget": 4,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.0025,
+    "minimum_tested_budget": 4,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.005,
+    "minimum_tested_budget": 4,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.01,
+    "minimum_tested_budget": 4,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.015,
+    "minimum_tested_budget": 4,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.02,
+    "minimum_tested_budget": 4,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.025,
+    "minimum_tested_budget": 4,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.03,
+    "minimum_tested_budget": 4,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.035,
+    "minimum_tested_budget": 4,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.04,
+    "minimum_tested_budget": 4,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.045,
+    "minimum_tested_budget": 4,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.05,
+    "minimum_tested_budget": 4,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.055,
+    "minimum_tested_budget": 4,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.06,
+    "minimum_tested_budget": 5,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.065,
+    "minimum_tested_budget": 5,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.07,
+    "minimum_tested_budget": 5,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.075,
+    "minimum_tested_budget": 5,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.08,
+    "minimum_tested_budget": 5,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.085,
+    "minimum_tested_budget": 5,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.09,
+    "minimum_tested_budget": 6,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.095,
+    "minimum_tested_budget": 6,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.1,
+    "minimum_tested_budget": 6,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.105,
+    "minimum_tested_budget": 6,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.11,
+    "minimum_tested_budget": 8,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.115,
+    "minimum_tested_budget": 8,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.12,
+    "minimum_tested_budget": 8,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.125,
+    "minimum_tested_budget": 8,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.13,
+    "minimum_tested_budget": 8,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.135,
+    "minimum_tested_budget": 10,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.14,
+    "minimum_tested_budget": 10,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.145,
+    "minimum_tested_budget": 10,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.15,
+    "minimum_tested_budget": 12,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.155,
+    "minimum_tested_budget": 12,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.16,
+    "minimum_tested_budget": 12,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.165,
+    "minimum_tested_budget": 14,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.17,
+    "minimum_tested_budget": 14,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.175,
+    "minimum_tested_budget": 16,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.18,
+    "minimum_tested_budget": 20,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.185,
+    "minimum_tested_budget": 26,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.19,
+    "minimum_tested_budget": 26,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.195,
+    "minimum_tested_budget": 26,
+    "status": "attained"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.2,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.205,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.21,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.215,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.22,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.225,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.23,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.235,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.24,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.245,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.25,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.255,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.26,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.265,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.27,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.275,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.28,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.285,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.29,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.295,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "test_noise": 0.3,
+    "minimum_tested_budget": null,
+    "status": "not_attained_in_tested_range"
+  }
+]

@@ -1,0 +1,193 @@
+[
+  {
+    "command": [
+      "python",
+      "-m",
+      "ruff",
+      "check",
+      "src",
+      "tests",
+      "examples",
+      "reproduce.py",
+      "--fix"
+    ],
+    "exit_code": 0,
+    "seconds": 0.028,
+    "output": "All checks passed!\n"
+  },
+  {
+    "command": [
+      "python",
+      "-m",
+      "ruff",
+      "format",
+      "src",
+      "tests",
+      "examples",
+      "reproduce.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.025,
+    "output": "7 files reformatted, 6 files left unchanged\n"
+  },
+  {
+    "command": [
+      "python",
+      "-m",
+      "pytest",
+      "-q"
+    ],
+    "exit_code": 0,
+    "seconds": 6.191,
+    "output": ".......................................................                  [100%]\n55 passed in 5.02s\n"
+  },
+  {
+    "command": [
+      "python",
+      "-m",
+      "ruff",
+      "check",
+      "src",
+      "tests",
+      "examples",
+      "reproduce.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.029,
+    "output": "All checks passed!\n"
+  },
+  {
+    "command": [
+      "python",
+      "examples/check_recorded_result.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.077,
+    "output": "Oscillatory value, guided, three queries: 0.047 +/- 0.006\n"
+  },
+  {
+    "command": [
+      "python",
+      "reproduce.py",
+      "audit",
+      "--output",
+      "outputs/final-audit"
+    ],
+    "exit_code": 0,
+    "seconds": 1.688,
+    "output": "{\n  \"scope\": \"available\",\n  \"python\": \"3.12.14\",\n  \"numpy\": \"2.5.3\",\n  \"integrity\": {\n    \"files_verified\": 4822,\n    \"bytes_verified\": 80320461\n  },\n  \"sources\": {\n    \"frozen_source_checks\": 38\n  },\n  \"measurements\": {\n    \"npz_files\": 545,\n    \"metric_arrays\": 6348,\n    \"exact_recorded_means\": 6348,\n    \"maximum_mean_absolute_difference\": 0.0,\n    \"absolute_tolerance\": 1e-08\n  },\n  \"selected_results\": {\n    \"table_1_groups\": 16,\n    \"figure_5_groups\": 96,\n    \"figure_6_and_table_4_groups\": 66,\n    \"table_2_groups\": 3\n  },\n  \"frontier_aggregates\": {\n    \"value_checkpoints_and_histories\": 33,\n    \"value_summary_rows\": 693,\n    \"value_frontier_records_reconstructed_from_recorded_means\": 176,\n    \"four_family_plot_records\": 176,\n    \"limitation\": \"Aggregate consistency is checked; unavailable per-task frontier errors are not verified. Local bracket checks for the other families do not establish the first crossing.\"\n  },\n  \"package\": {\n    \"archive_files\": 4822,\n    \"checkpoint_files_by_study\": {\n      \"noiseless_task_sweeps\": 144,\n      \"query_budget_extended\": 201,\n      \"results\": 30,\n      \"simple_address_control\": 12,\n      \"simple_value_control\": 12,\n      \"training_noise_study\": 96,\n      \"uniform_query_frontier_26\": 33,\n      \"verification\": 1\n    },\n    \"recorded_npz_files\": 545,\n    \"full_frontier_inputs_available\": false,\n    \"missing_input_count\": 2084,\n    \"missing_input_examples\": [\n      \"task_family_scaling/config.json\",\n      \"task_family_scaling/frontiers.json\",\n      \"task_family_scaling/results.json\",\n      \"task_family_scaling/selection.json\",\n      \"task_family_scaling/summary.json\",\n      \"uniform_query_frontier_26/per_task/primary_value_guided_n10_seed0_test0.npz\",\n      \"uniform_query_frontier_26/per_task/primary_value_guided_n10_seed0_test0p001.npz\",\n      \"uniform_query_frontier_26/per_task/primary_value_guided_n10_seed0_test0p0025.npz\"\n    ],\n    \"companion_archives\": [\n      \"reproducibility_frontiers_value.zip\",\n      \"reproducibility_frontiers_address.zip\"\n    ],\n    \"coverage\": \"partial: frontier plot data and value checkpoints are present; full frontier raw data are incomplete\"\n  },\n  \"status\": \"PASS_FOR_AVAILABLE_SCOPE\"\n}\n"
+  },
+  {
+    "command": [
+      "python",
+      "reproduce.py",
+      "status",
+      "--strict"
+    ],
+    "exit_code": 2,
+    "seconds": 0.085,
+    "output": "{\n  \"archive_files\": 4822,\n  \"checkpoint_files_by_study\": {\n    \"noiseless_task_sweeps\": 144,\n    \"query_budget_extended\": 201,\n    \"results\": 30,\n    \"simple_address_control\": 12,\n    \"simple_value_control\": 12,\n    \"training_noise_study\": 96,\n    \"uniform_query_frontier_26\": 33,\n    \"verification\": 1\n  },\n  \"recorded_npz_files\": 545,\n  \"full_frontier_inputs_available\": false,\n  \"missing_input_count\": 2084,\n  \"missing_input_examples\": [\n    \"task_family_scaling/config.json\",\n    \"task_family_scaling/frontiers.json\",\n    \"task_family_scaling/results.json\",\n    \"task_family_scaling/selection.json\",\n    \"task_family_scaling/summary.json\",\n    \"uniform_query_frontier_26/per_task/primary_value_guided_n10_seed0_test0.npz\",\n    \"uniform_query_frontier_26/per_task/primary_value_guided_n10_seed0_test0p001.npz\",\n    \"uniform_query_frontier_26/per_task/primary_value_guided_n10_seed0_test0p0025.npz\"\n  ],\n  \"companion_archives\": [\n    \"reproducibility_frontiers_value.zip\",\n    \"reproducibility_frontiers_address.zip\"\n  ],\n  \"coverage\": \"partial: frontier plot data and value checkpoints are present; full frontier raw data are incomplete\"\n}\n"
+  },
+  {
+    "command": [
+      "python",
+      "reproduce.py",
+      "audit",
+      "--scope",
+      "full",
+      "--output",
+      "outputs/blocked-full"
+    ],
+    "exit_code": 2,
+    "seconds": 0.129,
+    "output": "ERROR: Full audit requires both companion frontier archives. Run status, then import-archives.\n"
+  },
+  {
+    "command": [
+      "python",
+      "reproduce.py",
+      "train",
+      "--experiment",
+      "all",
+      "--plan"
+    ],
+    "exit_code": 2,
+    "seconds": 0.095,
+    "output": "{\n  \"experiment\": \"all\",\n  \"training_jobs\": 645,\n  \"missing_inputs\": [\n    \"task_family_scaling/config.json (in companion archives)\"\n  ],\n  \"ready\": false,\n  \"note\": \"All uses 645 jobs because six recovery checkpoints are shared with experiment 2. Experiment 1 also constructs six query controls without training them.\"\n}\n"
+  },
+  {
+    "command": [
+      "python",
+      "reproduce.py",
+      "train",
+      "--experiment",
+      "1",
+      "--plan"
+    ],
+    "exit_code": 0,
+    "seconds": 0.078,
+    "output": "{\n  \"experiment\": \"1\",\n  \"training_jobs\": 336,\n  \"missing_inputs\": [],\n  \"ready\": true,\n  \"note\": \"All uses 645 jobs because six recovery checkpoints are shared with experiment 2. Experiment 1 also constructs six query controls without training them.\"\n}\n"
+  },
+  {
+    "command": [
+      "python",
+      "-m",
+      "pip",
+      "install",
+      "--no-deps",
+      "-e",
+      "."
+    ],
+    "exit_code": 0,
+    "result": "Editable package built and installed successfully."
+  },
+  {
+    "command": [
+      "python",
+      "-m",
+      "build",
+      "--wheel",
+      "--no-isolation"
+    ],
+    "exit_code": 0,
+    "result": "Successfully built adaptivity_realizability-0.1.0-py3-none-any.whl."
+  },
+  {
+    "command": [
+      "adaptivity",
+      "status"
+    ],
+    "exit_code": 0,
+    "result": {
+      "archive_files": 4822,
+      "checkpoint_files_by_study": {
+        "noiseless_task_sweeps": 144,
+        "query_budget_extended": 201,
+        "results": 30,
+        "simple_address_control": 12,
+        "simple_value_control": 12,
+        "training_noise_study": 96,
+        "uniform_query_frontier_26": 33,
+        "verification": 1
+      },
+      "recorded_npz_files": 545,
+      "full_frontier_inputs_available": false,
+      "missing_input_count": 2084,
+      "missing_input_examples": [
+        "task_family_scaling/config.json",
+        "task_family_scaling/frontiers.json",
+        "task_family_scaling/results.json",
+        "task_family_scaling/selection.json",
+        "task_family_scaling/summary.json",
+        "uniform_query_frontier_26/per_task/primary_value_guided_n10_seed0_test0.npz",
+        "uniform_query_frontier_26/per_task/primary_value_guided_n10_seed0_test0p001.npz",
+        "uniform_query_frontier_26/per_task/primary_value_guided_n10_seed0_test0p0025.npz"
+      ],
+      "companion_archives": [
+        "reproducibility_frontiers_value.zip",
+        "reproducibility_frontiers_address.zip"
+      ],
+      "coverage": "partial: frontier plot data and value checkpoints are present; full frontier raw data are incomplete"
+    }
+  }
+]

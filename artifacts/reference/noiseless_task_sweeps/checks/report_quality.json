@@ -1,0 +1,13 @@
+{
+  "checked_utc": "2026-10-09T08:54:47.715498+00:00",
+  "report_pages_visually_inspected": [
+    1,
+    2,
+    3
+  ],
+  "standalone_figure_visually_inspected": true,
+  "layout_issues": [],
+  "math_style_and_reference_clarity_reviewed": true,
+  "all_output_provenance_hashes_verified": true,
+  "report_sha256": "834dd0dea1b4aa763955f15057e9ef22540ad55d2f23c92b15d0dec4551bc53d"
+}

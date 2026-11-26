@@ -1,0 +1,10 @@
+{
+  "pngs_bitwise_equal": true,
+  "png_sha256": {
+    "address_queries": "060c85dfb3c97f777fd1b4bbe2b9cf753483a9761d9d33dd87c9d696cf589938",
+    "noise_and_budget": "3f2b891ea2c8e5747cda8e03faee28ba1c51342b515fe84315a2b9ce4976d0c4",
+    "query_recovery": "fe0f740c1fd38d70cd0da1c5c95105294e5a638195afcab22b622cd9e9bebcd2",
+    "noise_query_frontiers": "bf81b11574a6ee4da8891f22185be16685622c5ff5ed6ace189887bec94c2467"
+  },
+  "table_macros_bitwise_equal": true
+}

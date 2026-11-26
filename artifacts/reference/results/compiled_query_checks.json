@@ -1,0 +1,50 @@
+[
+  {
+    "family": "value",
+    "seed": 0,
+    "parameter_count": 11331,
+    "dense_query_address_max_error": 0.0,
+    "static_query_error": 0.0,
+    "queries": 3
+  },
+  {
+    "family": "value",
+    "seed": 1,
+    "parameter_count": 11331,
+    "dense_query_address_max_error": 0.0,
+    "static_query_error": 0.0,
+    "queries": 3
+  },
+  {
+    "family": "value",
+    "seed": 2,
+    "parameter_count": 11331,
+    "dense_query_address_max_error": 0.0,
+    "static_query_error": 0.0,
+    "queries": 3
+  },
+  {
+    "family": "address",
+    "seed": 0,
+    "parameter_count": 11331,
+    "dense_query_address_max_error": 5.960464477539063e-08,
+    "static_query_error": 0.0,
+    "queries": 3
+  },
+  {
+    "family": "address",
+    "seed": 1,
+    "parameter_count": 11331,
+    "dense_query_address_max_error": 5.960464477539063e-08,
+    "static_query_error": 0.0,
+    "queries": 3
+  },
+  {
+    "family": "address",
+    "seed": 2,
+    "parameter_count": 11331,
+    "dense_query_address_max_error": 5.960464477539063e-08,
+    "static_query_error": 0.0,
+    "queries": 3
+  }
+]

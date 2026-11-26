@@ -1,0 +1,11 @@
+{
+  "description": "Same train_one, settings, seeds, and architecture; replace g_4(s) by s only.",
+  "sha256": {
+    "agentic.py": "e5faf4793f9310ec249f507a0db9065efe1c684aecf954646a8df07725e6e848",
+    "simple_value_control.py": "d4836b9093d346d5b4d872583cf008df8d4519388c42e5e35a30108d237d880c",
+    "simple_address_control.py": "8f03df72e2b2e881167e8001ed26401ea60c9c3ebd6d3e7b8a59afde93799485",
+    "results\\config.json": "bff8e06bfdb434c76c6976616e97f59954eaa133b8a4b020e3bd43103be7fa15",
+    "results\\results.json": "e84ca3bef76016639314923572f83332eca74be292dfbc5fd804cd281aecc300",
+    "simple_address_control\\results.json": "2c1b38561652d000c6adae0fb674de6403b6206091bfef073bad4c8873bb1947"
+  }
+}

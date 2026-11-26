@@ -1,0 +1,27 @@
+{
+  "frozen_sources_verified": 20,
+  "frontier_source_hashes_verified": true,
+  "adaptive_frontier_source_hashes_verified": true,
+  "historical_source_verified": true,
+  "results_arrays": 192,
+  "simple_address_control_arrays": 96,
+  "simple_value_control_arrays": 96,
+  "query_budget_extended_arrays": 132,
+  "training_noise_study_arrays": 2376,
+  "uniform_query_frontier_26_arrays": 8316,
+  "training_histories_verified": 33,
+  "final_optimizer_states_verified": 33,
+  "metric_arrays_checked": 11208,
+  "adaptive_frontiers": {
+    "models": 132,
+    "new_checkpoint_files": 99,
+    "reused_checkpoint_files": 33,
+    "histories_verified": 132,
+    "model_noise_evaluations": 8316,
+    "grid_maximum_arrays_verified": 8316,
+    "summary_rows": 2772,
+    "frontier_rows": 704,
+    "source_hashes_verified": true,
+    "summary_and_frontiers_exact": true
+  }
+}

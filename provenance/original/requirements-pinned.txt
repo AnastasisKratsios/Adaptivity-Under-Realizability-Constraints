@@ -1,0 +1,5 @@
+# Versions used for training and figure reconstruction, on CPU.
+# A compatible Python and platform-specific PyTorch wheel are required.
+torch==2.14.1
+numpy==2.5.3
+matplotlib==3.11.2

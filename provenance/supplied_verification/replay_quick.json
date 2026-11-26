@@ -1,0 +1,12 @@
+{
+  "conditions": 6,
+  "all_arrays_bitwise_equal": true,
+  "records": [
+    "results\\models\\address_guided_seed0.pt",
+    "simple_address_control\\models\\address_linear_guided_seed0.pt",
+    "simple_value_control\\models\\value_linear_guided_seed0.pt",
+    "value_guided_n4_seed0_pre0_joint0p02_test0p02.npz",
+    "trained_repeat_value_guided_n4_seed0_noise0p02_first.npz",
+    "primary_value_guided_n26_seed0"
+  ]
+}

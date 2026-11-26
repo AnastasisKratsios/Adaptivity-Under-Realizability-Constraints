@@ -1,0 +1,74 @@
+[
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "all_bracketed": {
+      "points": 2,
+      "exponent": null
+    },
+    "budgets_14_and_above": {
+      "points": 2,
+      "exponent": null
+    },
+    "budgets_20_and_above": {
+      "points": 2,
+      "exponent": null
+    },
+    "successive_doublings": [],
+    "note": "Descriptive log-log fits, excluding clean-floor failures and right-censoring; no extrapolation."
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "all_bracketed": {
+      "points": 2,
+      "exponent": null
+    },
+    "budgets_14_and_above": {
+      "points": 2,
+      "exponent": null
+    },
+    "budgets_20_and_above": {
+      "points": 2,
+      "exponent": null
+    },
+    "successive_doublings": [],
+    "note": "Descriptive log-log fits, excluding clean-floor failures and right-censoring; no extrapolation."
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "all_bracketed": {
+      "points": 2,
+      "exponent": null
+    },
+    "budgets_14_and_above": {
+      "points": 2,
+      "exponent": null
+    },
+    "budgets_20_and_above": {
+      "points": 2,
+      "exponent": null
+    },
+    "successive_doublings": [],
+    "note": "Descriptive log-log fits, excluding clean-floor failures and right-censoring; no extrapolation."
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "all_bracketed": {
+      "points": 2,
+      "exponent": null
+    },
+    "budgets_14_and_above": {
+      "points": 2,
+      "exponent": null
+    },
+    "budgets_20_and_above": {
+      "points": 2,
+      "exponent": null
+    },
+    "successive_doublings": [],
+    "note": "Descriptive log-log fits, excluding clean-floor failures and right-censoring; no extrapolation."
+  }
+]

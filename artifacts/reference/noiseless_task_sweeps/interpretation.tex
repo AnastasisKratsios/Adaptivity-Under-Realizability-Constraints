@@ -1,0 +1,19 @@
+\textbf{Interpretation.}
+Simple maps change the behavior at small budgets. For simple values, all
+methods achieve low error with three queries, and extra queries give no
+consistent gain. For simple addresses, the adaptive and guided agents
+reach errors of $0.070$ and $0.061$ at $N=3$, respectively. The fixed grid
+reaches $0.069$ at $N=8$, down from $0.409$ at $N=3$.
+
+Oscillatory maps create a different need for queries. On oscillatory
+values, guidance already gives $0.055$ at $N=3$, whereas the adaptive
+agent without pretraining improves from $0.245$ at $N=3$ to $0.095$ at
+$N=8$. On oscillatory addresses, even the guided agent improves from
+$0.481$ to $0.092$ over the same budgets.
+
+The comparisons support the following explanation: additional queries
+can compensate for difficulty using the cues by providing direct
+observations of the moving hat. Once a short query strategy succeeds,
+the noiseless curves show little further gain. Several errors increase
+at larger budgets; the curves describe separately trained agents under
+the stated training schedule.

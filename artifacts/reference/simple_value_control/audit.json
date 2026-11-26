@@ -1,0 +1,67 @@
+{
+  "models_checked": 12,
+  "per_task_arrays_checked": 96,
+  "selected_checkpoint_verified": true,
+  "checks": [
+    {
+      "key": "value_linear_adaptive_seed0",
+      "all_metrics_bitwise_equal": true,
+      "selected_step": 5000
+    },
+    {
+      "key": "value_linear_adaptive_seed1",
+      "all_metrics_bitwise_equal": true,
+      "selected_step": 4000
+    },
+    {
+      "key": "value_linear_adaptive_seed2",
+      "all_metrics_bitwise_equal": true,
+      "selected_step": 4000
+    },
+    {
+      "key": "value_linear_fixed_seed0",
+      "all_metrics_bitwise_equal": true,
+      "selected_step": 5000
+    },
+    {
+      "key": "value_linear_fixed_seed1",
+      "all_metrics_bitwise_equal": true,
+      "selected_step": 5000
+    },
+    {
+      "key": "value_linear_fixed_seed2",
+      "all_metrics_bitwise_equal": true,
+      "selected_step": 4000
+    },
+    {
+      "key": "value_linear_guided_seed0",
+      "all_metrics_bitwise_equal": true,
+      "selected_step": 5000
+    },
+    {
+      "key": "value_linear_guided_seed1",
+      "all_metrics_bitwise_equal": true,
+      "selected_step": 5000
+    },
+    {
+      "key": "value_linear_guided_seed2",
+      "all_metrics_bitwise_equal": true,
+      "selected_step": 5000
+    },
+    {
+      "key": "value_linear_oracle_seed0",
+      "all_metrics_bitwise_equal": true,
+      "selected_step": 5000
+    },
+    {
+      "key": "value_linear_oracle_seed1",
+      "all_metrics_bitwise_equal": true,
+      "selected_step": 5000
+    },
+    {
+      "key": "value_linear_oracle_seed2",
+      "all_metrics_bitwise_equal": true,
+      "selected_step": 5000
+    }
+  ]
+}

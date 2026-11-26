@@ -1,0 +1,11 @@
+{
+  "agents": 4,
+  "checkpoints": [
+    "query_budget_extended/models/address_guided_n3_seed0_noise0.pt",
+    "query_budget_extended/models/value_guided_n3_seed0_noise0.pt",
+    "noiseless_task_sweeps/models/address_linear_guided_n3_seed0_noise0.pt",
+    "noiseless_task_sweeps/models/value_linear_guided_n3_seed0_noise0.pt"
+  ],
+  "validation_scores_exact": true,
+  "all_test_metric_arrays_bitwise_equal": true
+}

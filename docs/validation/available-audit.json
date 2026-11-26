@@ -1,0 +1,64 @@
+{
+  "scope": "available",
+  "python": "3.12.14",
+  "numpy": "2.5.3",
+  "integrity": {
+    "files_verified": 4822,
+    "bytes_verified": 80320461
+  },
+  "sources": {
+    "frozen_source_checks": 38
+  },
+  "measurements": {
+    "npz_files": 545,
+    "metric_arrays": 6348,
+    "exact_recorded_means": 6348,
+    "maximum_mean_absolute_difference": 0.0,
+    "absolute_tolerance": 1e-08
+  },
+  "selected_results": {
+    "table_1_groups": 16,
+    "figure_5_groups": 96,
+    "figure_6_and_table_4_groups": 66,
+    "table_2_groups": 3
+  },
+  "frontier_aggregates": {
+    "value_checkpoints_and_histories": 33,
+    "value_summary_rows": 693,
+    "value_frontier_records_reconstructed_from_recorded_means": 176,
+    "four_family_plot_records": 176,
+    "limitation": "Aggregate consistency is checked; unavailable per-task frontier errors are not verified. Local bracket checks for the other families do not establish the first crossing."
+  },
+  "package": {
+    "archive_files": 4822,
+    "checkpoint_files_by_study": {
+      "noiseless_task_sweeps": 144,
+      "query_budget_extended": 201,
+      "results": 30,
+      "simple_address_control": 12,
+      "simple_value_control": 12,
+      "training_noise_study": 96,
+      "uniform_query_frontier_26": 33,
+      "verification": 1
+    },
+    "recorded_npz_files": 545,
+    "full_frontier_inputs_available": false,
+    "missing_input_count": 2084,
+    "missing_input_examples": [
+      "task_family_scaling/config.json",
+      "task_family_scaling/frontiers.json",
+      "task_family_scaling/results.json",
+      "task_family_scaling/selection.json",
+      "task_family_scaling/summary.json",
+      "uniform_query_frontier_26/per_task/primary_value_guided_n10_seed0_test0.npz",
+      "uniform_query_frontier_26/per_task/primary_value_guided_n10_seed0_test0p001.npz",
+      "uniform_query_frontier_26/per_task/primary_value_guided_n10_seed0_test0p0025.npz"
+    ],
+    "companion_archives": [
+      "reproducibility_frontiers_value.zip",
+      "reproducibility_frontiers_address.zip"
+    ],
+    "coverage": "partial: frontier plot data and value checkpoints are present; full frontier raw data are incomplete"
+  },
+  "status": "PASS_FOR_AVAILABLE_SCOPE"
+}

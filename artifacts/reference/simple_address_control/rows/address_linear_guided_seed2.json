@@ -1,0 +1,20 @@
+{
+  "family": "address_linear",
+  "method": "guided",
+  "seed": 2,
+  "parameters": 11331,
+  "decoder_parameters": 8897,
+  "query_parameters": 2434,
+  "best_step": 5000,
+  "training_seconds": 23.975129399914294,
+  "mean_grid_sup": 0.054716695100069046,
+  "mean_grid_mse": 0.00016943778609856963,
+  "mean_moving_peak_error": 0.007117302622646093,
+  "mean_static_peak_error": 0.016169434413313866,
+  "mean_q2_static_hit": 1.0,
+  "mean_any_moving_hit": 1.0,
+  "mean_q3_moving_hit": 1.0,
+  "mean_q3_address_error": 0.00020541809499263763,
+  "p95_grid_sup": 0.09141966700553894,
+  "max_grid_sup": 0.13411107659339905
+}

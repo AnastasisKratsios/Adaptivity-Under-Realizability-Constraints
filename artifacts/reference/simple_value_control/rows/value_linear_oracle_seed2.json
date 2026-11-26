@@ -1,0 +1,20 @@
+{
+  "family": "value_linear",
+  "method": "oracle",
+  "seed": 2,
+  "parameters": 8897,
+  "decoder_parameters": 8897,
+  "query_parameters": 0,
+  "best_step": 5000,
+  "training_seconds": 14.763992700027302,
+  "mean_grid_sup": 0.04963471367955208,
+  "mean_grid_mse": 0.00016413313278462738,
+  "mean_moving_peak_error": 0.01287515927106142,
+  "mean_static_peak_error": 0.013367943465709686,
+  "mean_q2_static_hit": 1.0,
+  "mean_any_moving_hit": 1.0,
+  "mean_q3_moving_hit": 1.0,
+  "mean_q3_address_error": 0.0,
+  "p95_grid_sup": 0.06906697899103165,
+  "max_grid_sup": 0.08514130115509033
+}

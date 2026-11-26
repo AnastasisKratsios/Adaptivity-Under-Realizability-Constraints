@@ -1,0 +1,11 @@
+{
+  "guidance_updates": 2,
+  "joint_updates": 2,
+  "training_batch": 4,
+  "family": "address_linear",
+  "method": "guided",
+  "budget": 3,
+  "output_restored": true,
+  "cached_job_preserves_checkpoint": true,
+  "note": "Wrapper smoke check only; no scientific result was retrained."
+}

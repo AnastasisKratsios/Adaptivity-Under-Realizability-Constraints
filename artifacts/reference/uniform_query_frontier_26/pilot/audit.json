@@ -1,0 +1,21 @@
+{
+  "primary_training_runs": 6,
+  "continued_training_runs": 0,
+  "primary_measurements": 378,
+  "total_measurements": 378,
+  "noise_levels": 63,
+  "saved_metric_arrays_checked": 1512,
+  "parameters_at_every_budget": 17122,
+  "checkpoints_unchanged": true,
+  "validation_checkpoint_selection_checked": true,
+  "all_seeds_retained": true,
+  "test_used_for_checkpoint_selection": false,
+  "all_training_configs_identical": true,
+  "all_training_runs_finished_10000": true,
+  "guidance_updates_per_run": 1500,
+  "joint_tasks_per_run": 1280000,
+  "training_batch_at_every_budget": 128,
+  "training_noise_at_every_budget": 0.08,
+  "all_runs_from_scratch": true,
+  "no_historical_points_in_frontier": true
+}

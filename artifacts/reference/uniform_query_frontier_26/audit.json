@@ -1,0 +1,13 @@
+{
+  "primary_training_runs": 33,
+  "continued_training_runs": 0,
+  "primary_measurements": 2079,
+  "total_measurements": 2079,
+  "noise_levels": 63,
+  "saved_metric_arrays_checked": 8316,
+  "parameters_at_every_budget": 17122,
+  "checkpoints_unchanged": true,
+  "validation_checkpoint_selection_checked": true,
+  "all_seeds_retained": true,
+  "test_used_for_checkpoint_selection": false
+}

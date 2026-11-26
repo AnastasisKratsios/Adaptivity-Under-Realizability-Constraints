@@ -1,0 +1,12 @@
+{
+  "completed": 144,
+  "total": 144,
+  "last": {
+    "key": "address_linear_guided_n14_seed2_noise0",
+    "cached": false,
+    "error": 0.06440987437963486,
+    "seconds": 96.06095819966868
+  },
+  "elapsed_seconds": 1094.3264040998183,
+  "updated_utc": "2026-10-09T08:49:30.684822+00:00"
+}

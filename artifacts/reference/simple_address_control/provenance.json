@@ -1,0 +1,9 @@
+{
+  "description": "Same train_one, settings, task streams and architecture as original pilot; affine address only.",
+  "sha256": {
+    "agentic.py": "e738e43c9aafdacb6d3aa76b0796a7f2708e92c4ee60ccb4fa8393a9de776d8f",
+    "simple_address_control.py": "8f03df72e2b2e881167e8001ed26401ea60c9c3ebd6d3e7b8a59afde93799485",
+    "results\\results.json": "e84ca3bef76016639314923572f83332eca74be292dfbc5fd804cd281aecc300",
+    "results\\config.json": "bff8e06bfdb434c76c6976616e97f59954eaa133b8a4b020e3bd43103be7fa15"
+  }
+}

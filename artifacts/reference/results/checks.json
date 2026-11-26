@@ -1,0 +1,19 @@
+{
+  "value": {
+    "oracle_context_verified": true,
+    "query_calls": 3,
+    "q2_gradient_L1": 0.05180933699011803,
+    "q3_gradient_L1": 0.169283639639616
+  },
+  "address": {
+    "oracle_context_verified": true,
+    "query_calls": 3,
+    "q2_gradient_L1": 0.0009305406420025975,
+    "q3_gradient_L1": 0.02659442648291588
+  },
+  "hidden_bit_nonleakage": true,
+  "parameter_counts": {
+    "adaptive": 11331,
+    "fixed": 11464
+  }
+}

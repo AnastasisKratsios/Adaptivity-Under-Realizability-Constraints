@@ -1,0 +1,140 @@
+[
+  {
+    "command": [
+      "python",
+      "-m",
+      "pytest",
+      "-q",
+      "-k",
+      "task_formula or tent_dyadic"
+    ],
+    "exit_code": 0,
+    "seconds": 2.664,
+    "output": "........                                                                 [100%]\n8 passed, 47 deselected in 1.66s\n",
+    "round": "Q1"
+  },
+  {
+    "command": [
+      "python",
+      "-m",
+      "pytest",
+      "-q",
+      "-k",
+      "available_audit_and_full_scope_guard"
+    ],
+    "exit_code": 0,
+    "seconds": 3.464,
+    "output": ".                                                                        [100%]\n1 passed, 54 deselected in 2.66s\n",
+    "round": "Q2"
+  },
+  {
+    "command": [
+      "python",
+      "-m",
+      "pytest",
+      "-q",
+      "-k",
+      "mean_before_crossing or sample_sd or evaluator_zero"
+    ],
+    "exit_code": 0,
+    "seconds": 1.893,
+    "output": "...                                                                      [100%]\n3 passed, 52 deselected in 1.02s\n",
+    "round": "Q3"
+  },
+  {
+    "command": [
+      "python",
+      "-m",
+      "pytest",
+      "-q",
+      "-k",
+      "parameter_counts or reference_grid"
+    ],
+    "exit_code": 0,
+    "seconds": 2.584,
+    "output": "......                                                                   [100%]\n6 passed, 49 deselected in 1.51s\n",
+    "round": "Q4"
+  },
+  {
+    "command": [
+      "python",
+      "-m",
+      "pytest",
+      "-q",
+      "-k",
+      "hat_boundaries or evaluation_grid"
+    ],
+    "exit_code": 0,
+    "seconds": 2.726,
+    "output": "..                                                                       [100%]\n2 passed, 53 deselected in 1.79s\n",
+    "round": "Q5"
+  },
+  {
+    "command": [
+      "python",
+      "-m",
+      "pytest",
+      "-q",
+      "-k",
+      "seeded_noise or counted_unclipped"
+    ],
+    "exit_code": 0,
+    "seconds": 2.499,
+    "output": "..                                                                       [100%]\n2 passed, 53 deselected in 1.62s\n",
+    "round": "Q6"
+  },
+  {
+    "command": [
+      "python",
+      "-m",
+      "pytest",
+      "-q",
+      "-k",
+      "optimizer_paths or constructed_relu"
+    ],
+    "exit_code": 0,
+    "seconds": 3.498,
+    "output": "...                                                                      [100%]\n3 passed, 52 deselected in 2.25s\n",
+    "round": "Q7"
+  },
+  {
+    "command": [
+      "python",
+      "-m",
+      "pytest",
+      "-q",
+      "-k",
+      "documentation_links or citation_and_author or archive_layout"
+    ],
+    "exit_code": 0,
+    "seconds": 2.006,
+    "output": "...                                                                      [100%]\n3 passed, 52 deselected in 1.30s\n",
+    "round": "Q8"
+  },
+  {
+    "command": [
+      "python",
+      "-m",
+      "pytest",
+      "-q",
+      "-k",
+      "rejects_invalid or invalid_query or unsafe_paths or companion_import or zip_traversal or invalid_replay"
+    ],
+    "exit_code": 0,
+    "seconds": 2.026,
+    "output": "..................                                                       [100%]\n18 passed, 37 deselected in 1.16s\n",
+    "round": "Q9"
+  },
+  {
+    "command": [
+      "python",
+      "-m",
+      "pytest",
+      "-q"
+    ],
+    "exit_code": 0,
+    "seconds": 5.427,
+    "output": ".......................................................                  [100%]\n55 passed in 4.28s\n",
+    "round": "Q10"
+  }
+]

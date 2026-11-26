@@ -1,0 +1,36 @@
+{
+  "old_test_and_validation_noise_prefixes_bitwise": true,
+  "legacy_models_bitwise_checked": 2,
+  "legacy_metric_arrays_bitwise_checked": 24,
+  "budgets_checked": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    20,
+    26
+  ],
+  "parameters_per_budget": [
+    17122,
+    17122,
+    17122,
+    17122,
+    17122,
+    17122,
+    17122,
+    17122,
+    17122,
+    17122,
+    17122
+  ],
+  "exact_query_counts": true,
+  "causal_query_maps": true,
+  "noisy_response_identity": true,
+  "finite_query_gradients": true,
+  "padded_history_masks": true
+}

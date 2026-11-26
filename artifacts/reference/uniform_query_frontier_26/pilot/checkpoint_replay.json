@@ -1,0 +1,48 @@
+{
+  "models": 6,
+  "arrays": 24,
+  "records": [
+    {
+      "key": "primary_value_guided_n20_seed0",
+      "checkpoint_sha256": "829e674f40977324215fc0652f556e61088d9e64e86d896d8dc83a55a494824f",
+      "validation_bitwise": true,
+      "test_means_bitwise": true,
+      "test_arrays_bitwise": 4
+    },
+    {
+      "key": "primary_value_guided_n20_seed1",
+      "checkpoint_sha256": "fcf8cfc7c16ca3953af84b185a18173dc67fb35a029066648370775793d738ff",
+      "validation_bitwise": true,
+      "test_means_bitwise": true,
+      "test_arrays_bitwise": 4
+    },
+    {
+      "key": "primary_value_guided_n20_seed2",
+      "checkpoint_sha256": "eab6be885183c93e229cde94e6f1ebf41537098a274012b90f39844d647de660",
+      "validation_bitwise": true,
+      "test_means_bitwise": true,
+      "test_arrays_bitwise": 4
+    },
+    {
+      "key": "primary_value_guided_n26_seed0",
+      "checkpoint_sha256": "e1baf662f5f44257604dd2f1e0a7a116b337473793747ead522031dd714d74cf",
+      "validation_bitwise": true,
+      "test_means_bitwise": true,
+      "test_arrays_bitwise": 4
+    },
+    {
+      "key": "primary_value_guided_n26_seed1",
+      "checkpoint_sha256": "529ee6b1203183151d7f0ed3ee8ee11ae7771071eea2971a1f4862428a3cfe67",
+      "validation_bitwise": true,
+      "test_means_bitwise": true,
+      "test_arrays_bitwise": 4
+    },
+    {
+      "key": "primary_value_guided_n26_seed2",
+      "checkpoint_sha256": "ef130683a215265d25e22fc25bed702dbd34c78c53f80fab674c954309f29caa",
+      "validation_bitwise": true,
+      "test_means_bitwise": true,
+      "test_arrays_bitwise": 4
+    }
+  ]
+}

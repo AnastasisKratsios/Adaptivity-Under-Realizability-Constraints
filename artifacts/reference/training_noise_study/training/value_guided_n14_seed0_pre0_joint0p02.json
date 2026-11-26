@@ -1,0 +1,127 @@
+{
+  "spec": {
+    "family": "value",
+    "method": "guided",
+    "budget": 14,
+    "seed": 0,
+    "pretrain_noise": 0.0,
+    "joint_noise": 0.02,
+    "reused": false,
+    "checkpoint": "training_noise_study/models/value_guided_n14_seed0_pre0_joint0p02.pt"
+  },
+  "config": {
+    "depth": 4,
+    "delta": 0.04,
+    "steps": 5000,
+    "batch_tasks": 32,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "validation_tasks": 128,
+    "test_tasks": 512,
+    "validate_every": 1000,
+    "decoder_warmup_steps": 250,
+    "query_pretrain_steps": 1500,
+    "families": [
+      "value",
+      "address"
+    ],
+    "methods": [
+      "grid",
+      "adaptive",
+      "guided"
+    ],
+    "torch": "2.14.1+cpu",
+    "numpy": "2.5.3",
+    "original_pilot_query_budget": 3,
+    "repeats": 8,
+    "max_queries": 14,
+    "budgets": [
+      3,
+      4,
+      5,
+      6,
+      8,
+      10,
+      12,
+      14
+    ],
+    "noise_levels": [
+      0.0,
+      0.02,
+      0.08
+    ],
+    "shared_query_map": true,
+    "fixed_history_slots": 14,
+    "decoder_width_adaptive": 64,
+    "decoder_width_grid": 72,
+    "task_seed": 20261006,
+    "noise_seed_first3": 284001,
+    "noise_seed_extra9": 485001,
+    "noise_seed_extra2": 485002,
+    "validation_noise_repetitions": 4,
+    "validation_task_seed": 911,
+    "validation_noise_first3_seed": 184001,
+    "validation_noise_extra9_seed": 385001,
+    "validation_noise_extra2_seed": 385002,
+    "training_task_seed_base": 60000,
+    "training_noise_seed_base": 98000,
+    "query_pretraining_task_seed_base": 33000,
+    "query_pretraining_noise_seed_base": 43000,
+    "balanced_remainder_order": "earlier stages first",
+    "study_version": 1,
+    "stage_pairs": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.02,
+        0.02
+      ],
+      [
+        0.08,
+        0.08
+      ],
+      [
+        0.0,
+        0.02
+      ],
+      [
+        0.02,
+        0.0
+      ],
+      [
+        0.0,
+        0.08
+      ],
+      [
+        0.08,
+        0.0
+      ]
+    ],
+    "test_noise_levels": [
+      0.0,
+      0.001,
+      0.0025,
+      0.005,
+      0.01,
+      0.02,
+      0.04,
+      0.08,
+      0.16
+    ],
+    "selection_noise": "joint_training_noise",
+    "source_hashes": {
+      "agentic.py": "7c2ab74f8102a03fe33fffcee01c077c88114037484285d5b9e81db88e2b5a4a",
+      "noise_study.py": "3f5f92b90cceceed987a0501fc693d159409d80cb928f9b5abe6c968edf970d5",
+      "query_budget.py": "7e153a1193b42da8898bd19a5936bdb2553f13d8dd640b8a2c149fca181a80d4"
+    }
+  },
+  "best_step": 5000,
+  "best_validation_error": 0.07575620710849762,
+  "training_seconds": 129.73333909991197,
+  "checkpoint_sha256": "f2a893a66a39d3de5943a323369a1328e3df1041e622f17112ce179a335838ef"
+}

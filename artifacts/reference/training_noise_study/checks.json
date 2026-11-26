@@ -1,0 +1,46 @@
+{
+  "reused_full_rollouts_bitwise_equal": true,
+  "pretraining_leaves_decoder_unchanged": true,
+  "pretraining_noise_changes_query_weights": true,
+  "test_levels": [
+    0.0,
+    0.001,
+    0.0025,
+    0.005,
+    0.01,
+    0.02,
+    0.04,
+    0.08,
+    0.16
+  ],
+  "stage_pairs": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.02,
+      0.02
+    ],
+    [
+      0.08,
+      0.08
+    ],
+    [
+      0.0,
+      0.02
+    ],
+    [
+      0.02,
+      0.0
+    ],
+    [
+      0.0,
+      0.08
+    ],
+    [
+      0.08,
+      0.0
+    ]
+  ]
+}

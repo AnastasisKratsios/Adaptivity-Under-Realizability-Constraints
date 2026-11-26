@@ -1,0 +1,35 @@
+{
+  "models": 624,
+  "new_models": 192,
+  "reused_models": 432,
+  "measurements": 5616,
+  "metric_arrays_checked": 67392,
+  "reused_diagonals_bitwise_equal": 432,
+  "zero_noise_repetition_checks": 624,
+  "query_diagnostics_checked": 1872,
+  "all_runs_complete_5000_updates": true,
+  "selection_uses_validation_only": true,
+  "all_test_noise_levels_use_same_checkpoint": true,
+  "original_source_files_unchanged": true,
+  "source_hashes": {
+    "agentic.py": "7c2ab74f8102a03fe33fffcee01c077c88114037484285d5b9e81db88e2b5a4a",
+    "noise_study.py": "3f5f92b90cceceed987a0501fc693d159409d80cb928f9b5abe6c968edf970d5",
+    "query_budget.py": "7e153a1193b42da8898bd19a5936bdb2553f13d8dd640b8a2c149fca181a80d4",
+    "training_noise.py": "259c91614be4002a4632b28ae2acebf0869bd0798a41e0671a69527056d4692c",
+    "training_noise_report.py": "e5c6a723bfe8f1d98c7d75773a8665a370bb6147c1d0bb81367f649f695974ed"
+  },
+  "training_equivalence": {
+    "matched_noise_training_weights_bitwise_equal": true,
+    "validation_history_exactly_equal": true,
+    "updates": 3,
+    "query_pretrain_updates": 2,
+    "includes_query_freeze_and_unfreeze": true
+  },
+  "report_labels_adjusted_after_data_audit": true,
+  "report_quality_checks": {
+    "pages": 9,
+    "latex_warnings": 0,
+    "all_pages_visually_checked": true,
+    "pdf_sha256": "a5a58389d294f03ff53e20c535bf2da171380563a8d7a711ec0048a71c5e4134"
+  }
+}

@@ -1,0 +1,338 @@
+[
+  {
+    "family": "value_linear",
+    "method": "grid",
+    "budget": 8,
+    "mean_error_reduction": -0.02183263252178828,
+    "seed_error_reductions": [
+      -0.020711444318294525,
+      -0.013086475431919098,
+      -0.031699977815151215
+    ],
+    "all_seeds_improve": false,
+    "hit_at_3": 0.267578125,
+    "hit_at_budget": 1.0
+  },
+  {
+    "family": "value_linear",
+    "method": "grid",
+    "budget": 14,
+    "mean_error_reduction": -0.03640212615331014,
+    "seed_error_reductions": [
+      -0.0418742373585701,
+      -0.04962810128927231,
+      -0.017704039812088013
+    ],
+    "all_seeds_improve": false,
+    "hit_at_3": 0.267578125,
+    "hit_at_budget": 1.0
+  },
+  {
+    "family": "value_linear",
+    "method": "adaptive",
+    "budget": 8,
+    "mean_error_reduction": -0.022779991229375202,
+    "seed_error_reductions": [
+      -0.01679551601409912,
+      -0.042656272649765015,
+      -0.008888185024261475
+    ],
+    "all_seeds_improve": false,
+    "hit_at_3": 0.24609375,
+    "hit_at_budget": 0.9231770833333334
+  },
+  {
+    "family": "value_linear",
+    "method": "adaptive",
+    "budget": 14,
+    "mean_error_reduction": -0.03367861360311508,
+    "seed_error_reductions": [
+      -0.03061952441930771,
+      -0.05102495849132538,
+      -0.019391357898712158
+    ],
+    "all_seeds_improve": false,
+    "hit_at_3": 0.24609375,
+    "hit_at_budget": 1.0
+  },
+  {
+    "family": "value_linear",
+    "method": "guided",
+    "budget": 8,
+    "mean_error_reduction": 0.00018722191452980042,
+    "seed_error_reductions": [
+      0.00026192888617515564,
+      0.00502985343337059,
+      -0.004730116575956345
+    ],
+    "all_seeds_improve": false,
+    "hit_at_3": 1.0,
+    "hit_at_budget": 1.0
+  },
+  {
+    "family": "value_linear",
+    "method": "guided",
+    "budget": 14,
+    "mean_error_reduction": -0.0020361741383870444,
+    "seed_error_reductions": [
+      0.001233171671628952,
+      -0.0028725191950798035,
+      -0.004469174891710281
+    ],
+    "all_seeds_improve": false,
+    "hit_at_3": 1.0,
+    "hit_at_budget": 1.0
+  },
+  {
+    "family": "value",
+    "method": "grid",
+    "budget": 8,
+    "mean_error_reduction": 0.12831922123829523,
+    "seed_error_reductions": [
+      0.10992403328418732,
+      0.1369292214512825,
+      0.1381044089794159
+    ],
+    "all_seeds_improve": true,
+    "hit_at_3": 0.267578125,
+    "hit_at_budget": 1.0
+  },
+  {
+    "family": "value",
+    "method": "grid",
+    "budget": 14,
+    "mean_error_reduction": 0.1454363688826561,
+    "seed_error_reductions": [
+      0.16505176573991776,
+      0.1271495521068573,
+      0.14410778880119324
+    ],
+    "all_seeds_improve": true,
+    "hit_at_3": 0.267578125,
+    "hit_at_budget": 1.0
+  },
+  {
+    "family": "value",
+    "method": "adaptive",
+    "budget": 8,
+    "mean_error_reduction": 0.14962942898273468,
+    "seed_error_reductions": [
+      0.14065080881118774,
+      0.15318770706653595,
+      0.15504977107048035
+    ],
+    "all_seeds_improve": true,
+    "hit_at_3": 0.2708333333333333,
+    "hit_at_budget": 1.0
+  },
+  {
+    "family": "value",
+    "method": "adaptive",
+    "budget": 14,
+    "mean_error_reduction": 0.1500676100452741,
+    "seed_error_reductions": [
+      0.1485142856836319,
+      0.14054156094789505,
+      0.16114698350429535
+    ],
+    "all_seeds_improve": true,
+    "hit_at_3": 0.2708333333333333,
+    "hit_at_budget": 1.0
+  },
+  {
+    "family": "value",
+    "method": "guided",
+    "budget": 8,
+    "mean_error_reduction": -0.0015536149342854817,
+    "seed_error_reductions": [
+      -0.00027555227279663086,
+      -0.003922641277313232,
+      -0.00046265125274658203
+    ],
+    "all_seeds_improve": false,
+    "hit_at_3": 1.0,
+    "hit_at_budget": 1.0
+  },
+  {
+    "family": "value",
+    "method": "guided",
+    "budget": 14,
+    "mean_error_reduction": -0.024357885122299194,
+    "seed_error_reductions": [
+      -0.028334230184555054,
+      -0.02445197105407715,
+      -0.02028745412826538
+    ],
+    "all_seeds_improve": false,
+    "hit_at_3": 1.0,
+    "hit_at_budget": 1.0
+  },
+  {
+    "family": "address_linear",
+    "method": "grid",
+    "budget": 8,
+    "mean_error_reduction": 0.3403770178556442,
+    "seed_error_reductions": [
+      0.3441028371453285,
+      0.32840876281261444,
+      0.3486194536089897
+    ],
+    "all_seeds_improve": true,
+    "hit_at_3": 0.267578125,
+    "hit_at_budget": 1.0
+  },
+  {
+    "family": "address_linear",
+    "method": "grid",
+    "budget": 14,
+    "mean_error_reduction": 0.3354276344180107,
+    "seed_error_reductions": [
+      0.3396911770105362,
+      0.33511122316122055,
+      0.3314805030822754
+    ],
+    "all_seeds_improve": true,
+    "hit_at_3": 0.267578125,
+    "hit_at_budget": 1.0
+  },
+  {
+    "family": "address_linear",
+    "method": "adaptive",
+    "budget": 8,
+    "mean_error_reduction": -0.002837159981330236,
+    "seed_error_reductions": [
+      -0.0026914551854133606,
+      0.007639411836862564,
+      -0.013459436595439911
+    ],
+    "all_seeds_improve": false,
+    "hit_at_3": 1.0,
+    "hit_at_budget": 1.0
+  },
+  {
+    "family": "address_linear",
+    "method": "adaptive",
+    "budget": 14,
+    "mean_error_reduction": -0.005437090992927551,
+    "seed_error_reductions": [
+      0.010737799108028412,
+      -0.023602358996868134,
+      -0.003446713089942932
+    ],
+    "all_seeds_improve": false,
+    "hit_at_3": 1.0,
+    "hit_at_budget": 1.0
+  },
+  {
+    "family": "address_linear",
+    "method": "guided",
+    "budget": 8,
+    "mean_error_reduction": 0.0016965630153814952,
+    "seed_error_reductions": [
+      0.011216972023248672,
+      -0.017764940857887268,
+      0.011637657880783081
+    ],
+    "all_seeds_improve": false,
+    "hit_at_3": 1.0,
+    "hit_at_budget": 1.0
+  },
+  {
+    "family": "address_linear",
+    "method": "guided",
+    "budget": 14,
+    "mean_error_reduction": 0.0018337008853753407,
+    "seed_error_reductions": [
+      0.011429093778133392,
+      0.006829891353845596,
+      -0.012757882475852966
+    ],
+    "all_seeds_improve": false,
+    "hit_at_3": 1.0,
+    "hit_at_budget": 1.0
+  },
+  {
+    "family": "address",
+    "method": "grid",
+    "budget": 8,
+    "mean_error_reduction": 0.2991008311510086,
+    "seed_error_reductions": [
+      0.2982238829135895,
+      0.2966253459453583,
+      0.30245326459407806
+    ],
+    "all_seeds_improve": true,
+    "hit_at_3": 0.255859375,
+    "hit_at_budget": 1.0
+  },
+  {
+    "family": "address",
+    "method": "grid",
+    "budget": 14,
+    "mean_error_reduction": 0.3733190943797429,
+    "seed_error_reductions": [
+      0.3799920529127121,
+      0.3572745770215988,
+      0.3826906532049179
+    ],
+    "all_seeds_improve": true,
+    "hit_at_3": 0.255859375,
+    "hit_at_budget": 1.0
+  },
+  {
+    "family": "address",
+    "method": "adaptive",
+    "budget": 8,
+    "mean_error_reduction": 0.35964683443307877,
+    "seed_error_reductions": [
+      0.3647460341453552,
+      0.3521704450249672,
+      0.3620240241289139
+    ],
+    "all_seeds_improve": true,
+    "hit_at_3": 0.26171875,
+    "hit_at_budget": 1.0
+  },
+  {
+    "family": "address",
+    "method": "adaptive",
+    "budget": 14,
+    "mean_error_reduction": 0.3837725793321927,
+    "seed_error_reductions": [
+      0.37518756091594696,
+      0.3842109590768814,
+      0.39191921800374985
+    ],
+    "all_seeds_improve": true,
+    "hit_at_3": 0.26171875,
+    "hit_at_budget": 1.0
+  },
+  {
+    "family": "address",
+    "method": "guided",
+    "budget": 8,
+    "mean_error_reduction": 0.38893596827983856,
+    "seed_error_reductions": [
+      0.3767173960804939,
+      0.3944431096315384,
+      0.39564739912748337
+    ],
+    "all_seeds_improve": true,
+    "hit_at_3": 0.2526041666666667,
+    "hit_at_budget": 1.0
+  },
+  {
+    "family": "address",
+    "method": "guided",
+    "budget": 14,
+    "mean_error_reduction": 0.4082150061925252,
+    "seed_error_reductions": [
+      0.4200884848833084,
+      0.4023819714784622,
+      0.40217456221580505
+    ],
+    "all_seeds_improve": true,
+    "hit_at_3": 0.2526041666666667,
+    "hit_at_budget": 1.0
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "family": "value",
+    "method": "fixed",
+    "mean_reconstruction_error": 0.2406202256679535,
+    "seed_sd_reconstruction_error": 0.0024836372402569245,
+    "mean_query_hit_rate": 0.2662760416666667
+  },
+  {
+    "family": "value",
+    "method": "adaptive",
+    "mean_reconstruction_error": 0.24364323914051056,
+    "seed_sd_reconstruction_error": 0.0025098762872590302,
+    "mean_query_hit_rate": 0.2591145833333333
+  },
+  {
+    "family": "value",
+    "method": "guided",
+    "mean_reconstruction_error": 0.04714181770881017,
+    "seed_sd_reconstruction_error": 0.005661483400596591,
+    "mean_query_hit_rate": 1.0
+  },
+  {
+    "family": "value",
+    "method": "oracle",
+    "mean_reconstruction_error": 0.04789642244577408,
+    "seed_sd_reconstruction_error": 0.005181659968037172,
+    "mean_query_hit_rate": 1.0
+  },
+  {
+    "family": "address",
+    "method": "fixed",
+    "mean_reconstruction_error": 0.4664469559987386,
+    "seed_sd_reconstruction_error": 0.00788924762289197,
+    "mean_query_hit_rate": 0.2545572916666667
+  },
+  {
+    "family": "address",
+    "method": "adaptive",
+    "mean_reconstruction_error": 0.4677038788795471,
+    "seed_sd_reconstruction_error": 0.006652528184860565,
+    "mean_query_hit_rate": 0.23567708333333334
+  },
+  {
+    "family": "address",
+    "method": "guided",
+    "mean_reconstruction_error": 0.4691067039966583,
+    "seed_sd_reconstruction_error": 0.006474322512069261,
+    "mean_query_hit_rate": 0.2526041666666667
+  },
+  {
+    "family": "address",
+    "method": "oracle",
+    "mean_reconstruction_error": 0.054792014261086784,
+    "seed_sd_reconstruction_error": 0.004373779946791127,
+    "mean_query_hit_rate": 1.0
+  }
+]

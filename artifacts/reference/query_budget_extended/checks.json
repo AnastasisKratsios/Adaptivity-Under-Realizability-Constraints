@@ -1,0 +1,63 @@
+{
+  "grid_parameter_count": 13753,
+  "adaptive_parameter_count": 13666,
+  "guided_parameter_count": 13666,
+  "original_n3_max_error_difference": 0.0,
+  "original_n3_conditions_checked": 18,
+  "repeated_zero_noise_predictions_agree": true,
+  "noisy_observations_verified": true,
+  "causal_history_verified": true,
+  "exact_call_budgets_verified": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    14
+  ],
+  "gradients_reach_shared_query_map": true,
+  "balanced_allocations": {
+    "3": [
+      1,
+      1,
+      1
+    ],
+    "4": [
+      2,
+      1,
+      1
+    ],
+    "5": [
+      2,
+      2,
+      1
+    ],
+    "6": [
+      2,
+      2,
+      2
+    ],
+    "8": [
+      3,
+      3,
+      2
+    ],
+    "10": [
+      4,
+      3,
+      3
+    ],
+    "12": [
+      4,
+      4,
+      4
+    ],
+    "14": [
+      5,
+      5,
+      4
+    ]
+  }
+}

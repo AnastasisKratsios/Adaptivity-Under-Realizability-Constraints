@@ -1,0 +1,24 @@
+{
+  "guidance_updates": 2,
+  "joint_updates": 2,
+  "query_budget": 3,
+  "test_tasks": 8,
+  "repeats": 2,
+  "metrics": {
+    "mean_grid_sup": 0.8618868589401245,
+    "mean_grid_mse": 0.04532748460769653,
+    "mean_moving_peak_error": 0.37699952721595764,
+    "mean_any_moving_hit": 0.375,
+    "mean_last_moving_hit": 0.375,
+    "mean_min_address_error": 0.0522020049393177,
+    "mean_near_center_hit": 0.0,
+    "mean_moving_query_count": 0.375,
+    "mean_first_cue_count": 1.0,
+    "mean_second_cue_count": 1.0,
+    "mean_close_pair_fraction": 0.0,
+    "mean_query_spread": 0.0
+  },
+  "status": "PASS",
+  "elapsed_seconds": 2.309809037999912,
+  "limitation": "Two guidance and two joint updates; not a scientific retraining."
+}

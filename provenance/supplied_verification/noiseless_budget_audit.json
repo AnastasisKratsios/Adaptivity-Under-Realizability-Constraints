@@ -1,0 +1,10 @@
+{
+  "agents": 288,
+  "curves": 12,
+  "curve_points": 96,
+  "metric_arrays": 3456,
+  "summaries_exact": true,
+  "source_and_checkpoint_hashes_verified": true,
+  "matched_protocol_verified": true,
+  "zero_noise_repetitions_identical": true
+}

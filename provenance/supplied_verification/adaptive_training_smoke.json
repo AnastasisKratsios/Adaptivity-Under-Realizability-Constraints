@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "conditions": [
+    "simple_value",
+    "simple_address",
+    "hard_address"
+  ],
+  "guidance_updates": 2,
+  "joint_updates": 2,
+  "note": "Implementation check only; frozen training functions called with reduced test configuration. Scientific weights/results unchanged."
+}

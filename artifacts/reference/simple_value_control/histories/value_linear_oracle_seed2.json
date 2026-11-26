@@ -1,0 +1,80 @@
+[
+  {
+    "step": 0,
+    "mean_grid_sup": 0.7855325937271118,
+    "mean_grid_mse": 0.027237804606556892,
+    "mean_moving_peak_error": 0.45933353900909424,
+    "mean_static_peak_error": 0.6073837876319885,
+    "mean_q2_static_hit": 1.0,
+    "mean_any_moving_hit": 1.0,
+    "mean_q3_moving_hit": 1.0,
+    "mean_q3_address_error": 0.0,
+    "p95_grid_sup": 0.9211707711219788,
+    "max_grid_sup": 0.932976484298706
+  },
+  {
+    "step": 1000,
+    "mean_grid_sup": 0.15612706542015076,
+    "mean_grid_mse": 0.004565110430121422,
+    "mean_moving_peak_error": 0.1396571695804596,
+    "mean_static_peak_error": 0.08695277571678162,
+    "mean_q2_static_hit": 1.0,
+    "mean_any_moving_hit": 1.0,
+    "mean_q3_moving_hit": 1.0,
+    "mean_q3_address_error": 0.0,
+    "p95_grid_sup": 0.30081772804260254,
+    "max_grid_sup": 0.3509434461593628
+  },
+  {
+    "step": 2000,
+    "mean_grid_sup": 0.06551328301429749,
+    "mean_grid_mse": 0.00048392193275503814,
+    "mean_moving_peak_error": 0.029732555150985718,
+    "mean_static_peak_error": 0.02473525144159794,
+    "mean_q2_static_hit": 1.0,
+    "mean_any_moving_hit": 1.0,
+    "mean_q3_moving_hit": 1.0,
+    "mean_q3_address_error": 0.0,
+    "p95_grid_sup": 0.10543478280305862,
+    "max_grid_sup": 0.14599435031414032
+  },
+  {
+    "step": 3000,
+    "mean_grid_sup": 0.05627712607383728,
+    "mean_grid_mse": 0.00025862784241326153,
+    "mean_moving_peak_error": 0.01315324567258358,
+    "mean_static_peak_error": 0.017724301666021347,
+    "mean_q2_static_hit": 1.0,
+    "mean_any_moving_hit": 1.0,
+    "mean_q3_moving_hit": 1.0,
+    "mean_q3_address_error": 0.0,
+    "p95_grid_sup": 0.08289335668087006,
+    "max_grid_sup": 0.10507027804851532
+  },
+  {
+    "step": 4000,
+    "mean_grid_sup": 0.05289067327976227,
+    "mean_grid_mse": 0.00019852034165523946,
+    "mean_moving_peak_error": 0.012965448200702667,
+    "mean_static_peak_error": 0.015582404099404812,
+    "mean_q2_static_hit": 1.0,
+    "mean_any_moving_hit": 1.0,
+    "mean_q3_moving_hit": 1.0,
+    "mean_q3_address_error": 0.0,
+    "p95_grid_sup": 0.07826461642980576,
+    "max_grid_sup": 0.08879203349351883
+  },
+  {
+    "step": 5000,
+    "mean_grid_sup": 0.05009765177965164,
+    "mean_grid_mse": 0.00018144986825063825,
+    "mean_moving_peak_error": 0.014752318151295185,
+    "mean_static_peak_error": 0.015271914191544056,
+    "mean_q2_static_hit": 1.0,
+    "mean_any_moving_hit": 1.0,
+    "mean_q3_moving_hit": 1.0,
+    "mean_q3_address_error": 0.0,
+    "p95_grid_sup": 0.07316673547029495,
+    "max_grid_sup": 0.08317945897579193
+  }
+]

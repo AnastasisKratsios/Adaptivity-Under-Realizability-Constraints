@@ -1,0 +1,72 @@
+{
+  "measurement_counts": {
+    "repeated": 1188,
+    "trained": 432,
+    "trained_repeat": 84
+  },
+  "complete_factorial_design": true,
+  "requested_budgets": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    14
+  ],
+  "summary_groups": 568,
+  "all_groups_have_seeds_0_1_2": true,
+  "fresh_models": 516,
+  "all_fresh_models_trained_5000_updates": true,
+  "all_fresh_architectures_have_14_history_slots": true,
+  "rollout_arrays_checked": 20448,
+  "largest_stored_mean_deviation": 0.0,
+  "largest_zero_noise_repetition_mean_deviation": 2.7939677238464355e-06,
+  "identical_four_call_allocations_produce_identical_results": true,
+  "matched_repetition_context_checks": [
+    "repeated_value_guided_n4_seed0_noise0p02_first",
+    "repeated_value_guided_n4_seed0_noise0p02_balanced",
+    "repeated_value_guided_n5_seed0_noise0p02_first",
+    "repeated_value_guided_n5_seed0_noise0p02_balanced",
+    "repeated_value_guided_n6_seed0_noise0p02_first",
+    "repeated_value_guided_n6_seed0_noise0p02_balanced",
+    "repeated_value_guided_n8_seed0_noise0p02_first",
+    "repeated_value_guided_n8_seed0_noise0p02_balanced",
+    "repeated_value_guided_n10_seed0_noise0p02_first",
+    "repeated_value_guided_n10_seed0_noise0p02_balanced",
+    "repeated_value_guided_n12_seed0_noise0p02_first",
+    "repeated_value_guided_n12_seed0_noise0p02_balanced",
+    "repeated_value_guided_n14_seed0_noise0p02_first",
+    "repeated_value_guided_n14_seed0_noise0p02_balanced"
+  ],
+  "constant_parameter_counts": {
+    "fixed_grid": 13753,
+    "learned_or_guided": 13666
+  },
+  "reused_frozen_measurements_exactly_preserved": 378,
+  "full_query_policy_diagnostics": 432,
+  "report_tables_complete": true,
+  "matched_seedwise_comparisons_checked": 28,
+  "source_sha256": {
+    "agentic.py": "7c2ab74f8102a03fe33fffcee01c077c88114037484285d5b9e81db88e2b5a4a",
+    "noise_study.py": "3f5f92b90cceceed987a0501fc693d159409d80cb928f9b5abe6c968edf970d5",
+    "query_budget.py": "7e153a1193b42da8898bd19a5936bdb2553f13d8dd640b8a2c149fca181a80d4"
+  },
+  "report_validation": {
+    "pages": 6,
+    "rendered_pages_visually_inspected": 6,
+    "latex_layout_or_reference_warnings": 0,
+    "final_pdf_matches_inspected_copy": true,
+    "pdf_sha256": "accb19423dac1476189301f6925def38b97f0fd46f2086ea313312c7d34cc3be"
+  },
+  "handoff_manifest_checks": {
+    "required_sources_and_configs_exist": true,
+    "model_counts": {
+      "clean_source_models": 30,
+      "noisy_source_models": 72,
+      "query_budget_models": 516
+    },
+    "local_dependency_caches_excluded": true
+  }
+}

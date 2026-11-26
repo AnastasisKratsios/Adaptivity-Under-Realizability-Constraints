@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/scratch/a5589059ff71/adaptivity-realizability/src/adaptivity/execution.py", line 204, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/workspace/scratch/a5589059ff71/adaptivity-realizability/src/adaptivity/execution.py", line 183, in main
+    result = replay(workspace, args.suite, args.all_noise)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/a5589059ff71/adaptivity-realizability/src/adaptivity/execution.py", line 49, in replay
+    compare(str(path.relative_to(workspace)), arrays, workspace / folder / "per_task" / (path.stem + ".npz"))
+  File "/workspace/scratch/a5589059ff71/adaptivity-realizability/src/adaptivity/execution.py", line 34, in compare
+    raise ValueError(f"Replay mismatch: {label}:{metric}, max absolute difference={residual}. Reference data were not changed.")
+ValueError: Replay mismatch: results/models/address_guided_seed0.pt:grid_sup, max absolute difference=8.940696716308594e-08. Reference data were not changed.

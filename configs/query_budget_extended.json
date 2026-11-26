@@ -1,0 +1,93 @@
+{
+  "depth": 4,
+  "delta": 0.04,
+  "steps": 5000,
+  "batch_tasks": 32,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "validation_tasks": 128,
+  "test_tasks": 512,
+  "validate_every": 1000,
+  "decoder_warmup_steps": 250,
+  "query_pretrain_steps": 1500,
+  "families": [
+    "value",
+    "address"
+  ],
+  "methods": [
+    "grid",
+    "adaptive",
+    "guided"
+  ],
+  "torch": "2.14.1+cpu",
+  "numpy": "2.5.3",
+  "original_pilot_query_budget": 3,
+  "repeats": 8,
+  "max_queries": 14,
+  "budgets": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    14
+  ],
+  "noise_levels": [
+    0.0,
+    0.02,
+    0.08
+  ],
+  "shared_query_map": true,
+  "fixed_history_slots": 14,
+  "decoder_width_adaptive": 64,
+  "decoder_width_grid": 72,
+  "task_seed": 20261006,
+  "noise_seed_first3": 284001,
+  "noise_seed_extra9": 485001,
+  "noise_seed_extra2": 485002,
+  "validation_noise_repetitions": 4,
+  "validation_task_seed": 911,
+  "validation_noise_first3_seed": 184001,
+  "validation_noise_extra9_seed": 385001,
+  "validation_noise_extra2_seed": 385002,
+  "training_task_seed_base": 60000,
+  "training_noise_seed_base": 98000,
+  "query_pretraining_task_seed_base": 33000,
+  "query_pretraining_noise_seed_base": 43000,
+  "balanced_remainder_order": "earlier stages first",
+  "matched_repetition_controls": {
+    "family": "value",
+    "method": "guided",
+    "budgets": [
+      4,
+      5,
+      6,
+      8,
+      10,
+      12,
+      14
+    ],
+    "noise_levels": [
+      0.02,
+      0.08
+    ],
+    "allocations": [
+      "first",
+      "balanced"
+    ],
+    "seeds": [
+      0,
+      1,
+      2
+    ]
+  },
+  "completed_main_models": 432,
+  "completed_matched_repetition_models": 84,
+  "frozen_measurements": 1188,
+  "reused_frozen_measurements": 378
+}

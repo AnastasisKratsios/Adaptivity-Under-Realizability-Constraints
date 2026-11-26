@@ -1,0 +1,24 @@
+{
+  "generated_utc": "2026-10-09T08:54:15.902275+00:00",
+  "agents": 288,
+  "new_agents": 144,
+  "reused_agents": 144,
+  "file_sha256": {
+    "noiseless_task_sweeps_report.py": "6e5e8f30211e180fc16cdfc08789662bb3c2f97e38bbc56f05a45f52b7a6cb0c",
+    "noiseless_task_sweeps/config.json": "a5d66c93dadb821d27a8290c12b17c1a92080b69fdd4537e4d52b9acf6e2730f",
+    "noiseless_task_sweeps/summary.json": "27e7a81f81ac1ef59aa42cb7616bf0a53cca248eca15b609f54436512b8b6ac5",
+    "noiseless_task_sweeps/results.json": "d582bca10094b4a85cc661d8c9a7b78f5642a2cd9d1859566dd7396ac657a100",
+    "noiseless_task_sweeps/checks/protocol.json": "fd1ac2b40db905322c7b303f18dad080bccf9bba8d1c7dbe54663537e6ce3537",
+    "noiseless_task_sweeps/checks/audit.json": "d33c01558027818132c1cfa636387eb2d0848908dffeb447ce80620f38214174",
+    "noiseless_task_sweeps/checks/checkpoint_replay.json": "9fba686d139f44163f3176eff01ee8e5ec22eb33b9fdb429b1e455ff8c27628e",
+    "noiseless_task_sweeps/budget_comparisons.json": "e796261f147bdda3b99ca7fcd4260dd4e18ccb7b0a7189f614a7533286ee70c3",
+    "noiseless_task_sweeps/result_tables.tex": "b183b9f9e847b530a4c0ee964c4d3004e916a56e565ceb3fea31c14be00a3d64",
+    "noiseless_task_sweeps/interpretation.tex": "28615256f1b47a866bba611b1c449e6b3183fa0363ee6f2e907247a162cd0cbe",
+    "noiseless_task_sweeps/interpretation.txt": "80c5b81090fe682dbea69181ac9c9325d5307b44bbf0b6a20d0d73c7de1aa960",
+    "noiseless_task_sweeps/report.tex": "e439893e0d0fd90f403f3037a462a62eed7fe381f2e9bb98b594f73bc73f9eb2",
+    "noiseless_task_sweeps/report.pdf": "834dd0dea1b4aa763955f15057e9ef22540ad55d2f23c92b15d0dec4551bc53d",
+    "noiseless_task_sweeps/report.html": "d07ef4f2a2a78f533c2137c0efe9835e941f492aa2c8b6e047459548968e306e",
+    "noiseless_task_sweeps/noiseless_query_errors.pdf": "737edc864a3d20f667539de003e489d5ca22b9b0b1be514e5c881d1031f593c5",
+    "noiseless_task_sweeps/noiseless_query_errors.png": "3029ca97987b5e2907ad11a0db4a131c5ca79e45cdafb62790472bff95df3813"
+  }
+}

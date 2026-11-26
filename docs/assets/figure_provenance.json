@@ -1,0 +1,48 @@
+{
+  "figures": [
+    {
+      "name": "address_queries",
+      "sources": [
+        "generated/address_query_curves.json"
+      ],
+      "evidence": "recorded data; no checkpoint evaluation"
+    },
+    {
+      "name": "noiseless_query_errors",
+      "sources": [
+        "noiseless_task_sweeps/summary.json"
+      ],
+      "evidence": "recorded data; no checkpoint evaluation"
+    },
+    {
+      "name": "noise_and_budget",
+      "sources": [
+        "training_noise_study/summary.json"
+      ],
+      "evidence": "recorded data; no checkpoint evaluation"
+    },
+    {
+      "name": "recovery_comparison",
+      "sources": [
+        "query_budget_extended/summary.json"
+      ],
+      "evidence": "recorded data; no checkpoint evaluation"
+    },
+    {
+      "name": "query_recovery",
+      "sources": [
+        "query_budget_extended/examples/trained_value_guided_n4_seed0_noise0p02_free.json"
+      ],
+      "evidence": "recorded data; no checkpoint evaluation"
+    },
+    {
+      "name": "adaptive_frontiers_by_family",
+      "sources": [
+        "generated/adaptive_frontier_plot_data.json"
+      ],
+      "evidence": "supplied plot records; not a raw-array frontier verification"
+    }
+  ],
+  "count": 6,
+  "plotting_only": true
+}

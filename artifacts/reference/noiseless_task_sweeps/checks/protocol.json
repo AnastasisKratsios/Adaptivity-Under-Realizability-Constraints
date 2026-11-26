@@ -1,0 +1,27 @@
+{
+  "value_linear_grid_parameters": 13753,
+  "value_linear_adaptive_parameters": 13666,
+  "value_linear_guided_parameters": 13666,
+  "address_linear_grid_parameters": 13753,
+  "address_linear_adaptive_parameters": 13666,
+  "address_linear_guided_parameters": 13666,
+  "original_training_reproduced_bitwise": true,
+  "matched_protocol_fields": [
+    "depth",
+    "delta",
+    "steps",
+    "batch_tasks",
+    "validation_tasks",
+    "test_tasks",
+    "validate_every",
+    "decoder_warmup_steps",
+    "query_pretrain_steps",
+    "repeats",
+    "max_queries",
+    "fixed_history_slots"
+  ],
+  "new_runs": 144,
+  "reused_runs": 144,
+  "zero_noise_observations_verified": true,
+  "all_call_budgets_verified": true
+}

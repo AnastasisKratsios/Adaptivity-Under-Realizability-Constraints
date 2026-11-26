@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the paper below."
+title: "Adaptivity Under Realizability Constraints: Comparing In-Context and Agentic Learning"
+type: software
+version: 0.1.0
+authors:
+  - family-names: Kratsios
+    given-names: Anastasis
+    website: "https://anastasiskratsios.github.io/"
+  - family-names: Neuman
+    given-names: A. Martina
+    website: "https://sites.google.com/view/a-martina-neuman/home?authuser=0"
+  - family-names: Petersen
+    given-names: Philipp
+    website: "http://www.pc-petersen.eu/"
+url: "https://arxiv.org/abs/2605.04995"
+preferred-citation:
+  type: article
+  title: "Adaptivity Under Realizability Constraints: Comparing In-Context and Agentic Learning"
+  authors:
+    - family-names: Kratsios
+      given-names: Anastasis
+      website: "https://anastasiskratsios.github.io/"
+    - family-names: Neuman
+      given-names: A. Martina
+      website: "https://sites.google.com/view/a-martina-neuman/home?authuser=0"
+    - family-names: Petersen
+      given-names: Philipp
+      website: "http://www.pc-petersen.eu/"
+  journal: "arXiv preprint arXiv:2605.04995"
+  year: 2026
+  url: "https://arxiv.org/abs/2605.04995"

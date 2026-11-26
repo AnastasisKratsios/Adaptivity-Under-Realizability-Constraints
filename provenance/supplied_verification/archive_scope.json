@@ -1,0 +1,28 @@
+{
+  "archives": {
+    "reproducibility.zip": {
+      "files": 3549,
+      "uncompressed_bytes": 56883338
+    },
+    "reproducibility_frontiers_value.zip": {
+      "files": 2251,
+      "uncompressed_bytes": 106550703
+    },
+    "reproducibility_frontiers_address.zip": {
+      "files": 264,
+      "uncompressed_bytes": 64662916
+    }
+  },
+  "extraction": "Extract all three archives into one parent directory; all merge into reproducibility/.",
+  "omissions": [
+    "final optimizer states",
+    "auxiliary example traces",
+    "regenerable figure copies",
+    "obsolete workspace preservation manifest",
+    "bytecode and plotting caches",
+    "non-manuscript fixed-policy/supplied-map studies"
+  ],
+  "all_selected_checkpoints_and_error_arrays_retained": true,
+  "frontier_models": 132,
+  "frontier_noise_evaluations": 8316
+}

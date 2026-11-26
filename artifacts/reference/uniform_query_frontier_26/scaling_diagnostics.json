@@ -1,0 +1,150 @@
+[
+  {
+    "stage": "primary",
+    "error_threshold": 0.1,
+    "all_bracketed": {
+      "points": 7,
+      "budgets": [
+        8,
+        10,
+        12,
+        14,
+        16,
+        20,
+        26
+      ],
+      "exponent": 0.43173898201575395,
+      "coefficient": 0.020422758703074934,
+      "r_squared": 0.7807814647573137
+    },
+    "budgets_14_and_above": {
+      "points": 4,
+      "budgets": [
+        14,
+        16,
+        20,
+        26
+      ],
+      "exponent": 0.1636630388649068,
+      "coefficient": 0.0448115820243968,
+      "r_squared": 0.5856290549592107
+    },
+    "budgets_20_and_above": {
+      "points": 2,
+      "exponent": null
+    },
+    "successive_doublings": [],
+    "note": "Descriptive log-log fits, excluding clean-floor failures and right-censoring; no extrapolation."
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.15,
+    "all_bracketed": {
+      "points": 7,
+      "budgets": [
+        8,
+        10,
+        12,
+        14,
+        16,
+        20,
+        26
+      ],
+      "exponent": 0.3872219581045614,
+      "coefficient": 0.0374961666042134,
+      "r_squared": 0.9197556257773075
+    },
+    "budgets_14_and_above": {
+      "points": 4,
+      "budgets": [
+        14,
+        16,
+        20,
+        26
+      ],
+      "exponent": 0.24269076106254717,
+      "coefficient": 0.057347870960617886,
+      "r_squared": 0.9158161069492788
+    },
+    "budgets_20_and_above": {
+      "points": 2,
+      "exponent": null
+    },
+    "successive_doublings": [],
+    "note": "Descriptive log-log fits, excluding clean-floor failures and right-censoring; no extrapolation."
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.2,
+    "all_bracketed": {
+      "points": 7,
+      "budgets": [
+        8,
+        10,
+        12,
+        14,
+        16,
+        20,
+        26
+      ],
+      "exponent": 0.351314650967163,
+      "coefficient": 0.0537872414637574,
+      "r_squared": 0.941503210542118
+    },
+    "budgets_14_and_above": {
+      "points": 4,
+      "budgets": [
+        14,
+        16,
+        20,
+        26
+      ],
+      "exponent": 0.2455423261829329,
+      "coefficient": 0.07336732646143893,
+      "r_squared": 0.9446253167671886
+    },
+    "budgets_20_and_above": {
+      "points": 2,
+      "exponent": null
+    },
+    "successive_doublings": [],
+    "note": "Descriptive log-log fits, excluding clean-floor failures and right-censoring; no extrapolation."
+  },
+  {
+    "stage": "primary",
+    "error_threshold": 0.25,
+    "all_bracketed": {
+      "points": 7,
+      "budgets": [
+        8,
+        10,
+        12,
+        14,
+        16,
+        20,
+        26
+      ],
+      "exponent": 0.32100544003055825,
+      "coefficient": 0.07116334271869089,
+      "r_squared": 0.9556427610013745
+    },
+    "budgets_14_and_above": {
+      "points": 4,
+      "budgets": [
+        14,
+        16,
+        20,
+        26
+      ],
+      "exponent": 0.23763587721594864,
+      "coefficient": 0.09089364225418392,
+      "r_squared": 0.9564223395648833
+    },
+    "budgets_20_and_above": {
+      "points": 2,
+      "exponent": null
+    },
+    "successive_doublings": [],
+    "note": "Descriptive log-log fits, excluding clean-floor failures and right-censoring; no extrapolation."
+  }
+]

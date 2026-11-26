@@ -1,0 +1,29 @@
+{
+  "depth": 4,
+  "delta": 0.04,
+  "queries": 3,
+  "steps": 5000,
+  "batch_tasks": 32,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "validation_tasks": 128,
+  "test_tasks": 512,
+  "validate_every": 1000,
+  "decoder_warmup_steps": 250,
+  "query_pretrain_steps": 1500,
+  "families": [
+    "value",
+    "address"
+  ],
+  "methods": [
+    "fixed",
+    "adaptive",
+    "guided",
+    "oracle"
+  ],
+  "torch": "2.14.1+cpu",
+  "numpy": "2.5.3"
+}
