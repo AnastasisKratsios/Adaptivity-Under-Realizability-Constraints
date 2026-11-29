@@ -1,7 +1,7 @@
 # Adaptivity Under Realizability Constraints
 ### Comparing In-Context and Agentic Learning
 
-[Anastasis Kratsios](https://anastasiskratsios.github.io/) · [A. Martina Neuman](https://sites.google.com/view/a-martina-neuman/home?authuser=0) · [Philipp Petersen](http://www.pc-petersen.eu/)
+[Anastasis Kratsios](https://anastasiskratsios.github.io/) · [A. Martina Neuman](https://github.com/marsneumanwork-hash) · [Philipp Petersen](http://www.pc-petersen.eu/)
 
 **[Read the paper](https://arxiv.org/abs/2605.04995)** · [Reproduction guide](docs/reproducing.md) · [Mathematics → code](docs/mathematics.md) · [Validation report](docs/validation.md)
 
